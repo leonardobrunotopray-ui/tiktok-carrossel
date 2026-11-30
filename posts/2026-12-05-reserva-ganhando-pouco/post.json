@@ -1,0 +1,16 @@
+{
+  "title": "Reserva de emergência ganhando pouco: quanto guardar",
+  "description": "Reserva de emergência ganhando pouco é possível. Veja quanto tempo leva com R$ 100, R$ 150 ou R$ 250 por mês. Comenta quanto você consegue guardar 👇 #reservadeemergencia #guardardinheiro #economizar #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Conteúdo educativo. Exemplo com custo de vida de R$ 1.500 e meta de 3 meses, sem considerar rendimento.",
+  "slides": [
+    { "tipo": "capa", "fundo": "ouro", "grande": true, "titulo": "Reserva de emergência *ganhando pouco*", "subtitulo": "Quanto guardar por mês e em quanto tempo chega lá.", "chamada": "Arrasta" },
+    { "tipo": "destaque", "titulo": "Exemplo: custo de vida de R$ 1.500", "valor": "R$ 4.500", "texto": "Meta inicial: *3 meses* de gastos guardados." },
+    { "tipo": "destaque", "titulo": "Guardando R$ 100 por mês", "valor": "45 meses", "texto": "Parece longe, mas *já é um começo*." },
+    { "tipo": "destaque", "titulo": "Guardando R$ 150 por mês", "valor": "30 meses", "texto": "Só R$ 50 a mais e você chega *15 meses antes*." },
+    { "tipo": "destaque", "titulo": "Guardando R$ 250 por mês", "valor": "18 meses", "texto": "Use 13º e dinheiro extra para *acelerar*." },
+    { "tipo": "conteudo", "titulo": "Comece pela meta de 1 mês", "texto": "R$ 1.500 guardados já tiram você do sufoco na maioria dos imprevistos. *Um passo de cada vez.*" },
+    { "tipo": "final", "fundo": "ouro", "titulo": "Quanto você *consegue* guardar?", "texto": "Comenta o valor e salva pra acompanhar sua meta." }
+  ],
+  "cover_index": 0, "mode": "rascunho", "auto_add_music": true
+}

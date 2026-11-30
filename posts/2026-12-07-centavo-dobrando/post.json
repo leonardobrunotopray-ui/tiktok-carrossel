@@ -1,0 +1,16 @@
+{
+  "title": "R$ 1 milhão agora ou 1 centavo dobrando por 30 dias?",
+  "description": "Responde antes de arrastar: R$ 1 milhão agora ou 1 centavo dobrando por 30 dias? Comenta sua escolha 👇 e manda pra um amigo responder também. #juroscompostos #investimentos #educacaofinanceira #financaspessoais #dinheiro",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Conteúdo educativo. Exemplo matemático: no mundo real, investimentos não dobram todo dia.",
+  "slides": [
+    { "tipo": "capa", "fundo": "ouro", "grande": true, "titulo": "R$ 1 milhão agora ou *1\u00a0centavo* dobrando por 30 dias?", "subtitulo": "Escolhe antes de arrastar.", "chamada": "Ver resposta" },
+    { "tipo": "destaque", "titulo": "Dia 20", "valor": "R$ 5.242", "texto": "Parece que o milhão ganhou fácil, né?" },
+    { "tipo": "destaque", "titulo": "Dia 27", "valor": "R$ 671 mil", "texto": "Ainda falta. Faltam só *3 dias*." },
+    { "tipo": "destaque", "titulo": "Dia 28", "valor": "R$ 1,34 mi", "texto": "Passou o milhão. E ainda tem *2 dias*." },
+    { "tipo": "destaque", "titulo": "Dia 30", "valor": "R$ 5,37 mi", "texto": "O centavo virou *mais de R$ 5 milhões*." },
+    { "tipo": "conteudo", "titulo": "A lição dos juros compostos", "texto": "O crescimento parece lento no começo e acelera no final. Por isso, *começar cedo* vale mais que começar com muito." },
+    { "tipo": "final", "fundo": "ouro", "titulo": "Qual você *escolheu*?", "texto": "Comenta e manda pra um amigo responder antes de ver o resultado." }
+  ],
+  "cover_index": 0, "mode": "rascunho", "auto_add_music": true
+}

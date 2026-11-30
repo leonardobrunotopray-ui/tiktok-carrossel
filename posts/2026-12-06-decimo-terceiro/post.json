@@ -1,0 +1,15 @@
+{
+  "title": "13º salário: o que fazer antes de gastar",
+  "description": "O 13º chegou? Antes de gastar, faz isso. A 2ª parcela cai até 20 de dezembro. Salva e manda pra quem vai receber 📌 #decimoterceiro #13salario #financaspessoais #educacaofinanceira #dinheiro",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Conteúdo educativo. Prazos do 13º: Lei 4.749/1965. Não é recomendação financeira.",
+  "slides": [
+    { "tipo": "capa", "fundo": "ouro", "grande": true, "titulo": "Recebeu o *13º*? Faz isso antes de gastar.", "subtitulo": "A 2ª parcela cai até 20 de dezembro.", "chamada": "Arrasta" },
+    { "tipo": "conteudo", "numero": "1", "titulo": "Quite a dívida mais cara", "texto": "Rotativo do cartão e cheque especial primeiro. É o *melhor rendimento* que existe." },
+    { "tipo": "conteudo", "numero": "2", "titulo": "Separe as contas de janeiro", "texto": "IPVA, IPTU, material escolar. *Janeiro chega rápido.*" },
+    { "tipo": "conteudo", "numero": "3", "titulo": "Comece ou reforce a reserva", "texto": "Mesmo *uma parte* já faz diferença no próximo imprevisto." },
+    { "tipo": "conteudo", "numero": "4", "titulo": "Aí sim, aproveite", "texto": "Separe um valor *sem culpa* para o fim de ano. Planejado não é desperdício." },
+    { "tipo": "final", "fundo": "ouro", "titulo": "Salva e *manda* pra quem vai receber", "texto": "E comenta: qual vai ser o destino do seu 13º?" }
+  ],
+  "cover_index": 0, "mode": "rascunho", "auto_add_music": true
+}

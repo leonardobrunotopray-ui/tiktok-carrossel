@@ -1,0 +1,16 @@
+{
+  "title": "Parte 3: plano para sair do vermelho em 5 passos",
+  "description": "A parte 3 que vocês pediram! O plano completo pra sair do vermelho. Salva e começa hoje 📌 Manda pra quem precisa de um empurrão. #dividas #sairdasdividas #limpanome #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Conteúdo educativo. Não é recomendação financeira.",
+  "slides": [
+    { "tipo": "capa", "fundo": "ouro", "grande": true, "titulo": "Plano pra sair do *vermelho*", "subtitulo": "Parte 3. O passo 3 é o que mais gente erra.", "chamada": "Arrasta" },
+    { "tipo": "conteudo", "numero": "1", "titulo": "Liste todas as dívidas", "texto": "Para quem você deve, *quanto* e *quanto de juros*. Tudo num papel só." },
+    { "tipo": "conteudo", "numero": "2", "titulo": "Corte gastos por 3 meses", "texto": "Assinaturas, delivery, compras por impulso. Todo real que sobra *vai para a dívida*." },
+    { "tipo": "lista", "titulo": "3. Escolha a ordem certa", "itens": ["*Avalanche:* primeiro a de juros mais altos. Você paga menos no total", "*Bola de neve:* primeiro a menor. Você ganha motivação rápido"] },
+    { "tipo": "conteudo", "numero": "4", "titulo": "Negocie antes de pagar", "texto": "Peça desconto *à vista* e compare com o parcelado. Veja a Parte 2 no perfil." },
+    { "tipo": "conteudo", "numero": "5", "titulo": "Guarde um pouco, mesmo devendo", "texto": "Uma reserva pequena evita que o próximo imprevisto *vire dívida nova*." },
+    { "tipo": "final", "fundo": "ouro", "titulo": "Salva e *começa hoje*", "texto": "Manda pra quem precisa de um empurrão. Avalanche ou bola de neve? Comenta qual você vai usar." }
+  ],
+  "cover_index": 0, "mode": "rascunho", "auto_add_music": true
+}

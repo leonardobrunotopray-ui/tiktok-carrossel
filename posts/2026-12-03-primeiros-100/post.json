@@ -1,0 +1,15 @@
+{
+  "title": "Investe ou não? Onde deixar seus primeiros R$ 100",
+  "description": "Tem R$ 100 e não sabe se investe ou deixa parado? Compara as 3 opções mais seguras pra começar. Qual você usa hoje? Comenta 👇 #investimentos #comecarainvestir #tesourodireto #educacaofinanceira #financaspessoais",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Conteúdo educativo. Não é recomendação de investimento. Rentabilidade passada não garante rentabilidade futura.",
+  "slides": [
+    { "tipo": "capa", "fundo": "ouro", "grande": true, "titulo": "Tenho R$ 100. *Investe* ou não?", "subtitulo": "As 3 opções mais seguras pra começar, lado a lado.", "chamada": "Arrasta" },
+    { "tipo": "conteudo", "titulo": "Primeiro: dá pra começar com pouco", "texto": "As 3 opções a seguir aceitam *valores baixos* e você pode sacar quando precisar." },
+    { "tipo": "lista", "titulo": "Poupança", "itens": ["Fácil e *sem imposto de renda*", "Rende menos que as outras quando os juros do país estão altos"] },
+    { "tipo": "lista", "titulo": "Tesouro Selic", "itens": ["Título do *governo federal*, segue a taxa Selic", "Pode sacar a qualquer dia útil", "Tem imposto de renda, que diminui com o tempo"] },
+    { "tipo": "lista", "titulo": "CDB com liquidez diária", "itens": ["Procure os que rendem *100% do CDI ou mais*", "Garantido pelo FGC até *R$ 250 mil*", "Tem imposto de renda, que diminui com o tempo"] },
+    { "tipo": "final", "fundo": "ouro", "titulo": "Qual você usa *hoje*?", "texto": "Comenta: poupança, Tesouro ou CDB. E salva pra comparar depois." }
+  ],
+  "cover_index": 0, "mode": "rascunho", "auto_add_music": true
+}

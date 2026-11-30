@@ -1,0 +1,17 @@
+{
+  "title": "Teste: seu salário acaba antes do mês? 5 sinais",
+  "description": "Seu salário acaba antes do mês? Conta quantos desses sinais você tem e comenta o número 👇 Sem julgamento, todo mundo já passou por isso. #salario #dividas #organizacaofinanceira #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Conteúdo educativo. Não é recomendação financeira.",
+  "slides": [
+    { "tipo": "capa", "fundo": "ouro", "grande": true, "titulo": "Seu salário *acaba* antes do mês?", "subtitulo": "Conta quantos desses 5 sinais você tem.", "chamada": "Fazer o teste" },
+    { "tipo": "conteudo", "numero": "1", "titulo": "Usa cartão ou cheque especial pra fechar o mês", "texto": "Se o mês só fecha com *dinheiro emprestado*, ele já não está fechando." },
+    { "tipo": "conteudo", "numero": "2", "titulo": "Não sabe quanto gastou no mês passado", "texto": "Sem saber *para onde vai*, não tem como sobrar." },
+    { "tipo": "conteudo", "numero": "3", "titulo": "Parcela até o mercado", "texto": "Parcelar o básico é sinal de que o salário *já chega comprometido*." },
+    { "tipo": "conteudo", "numero": "4", "titulo": "Não tem nada guardado", "texto": "Qualquer imprevisto vira *dívida nova*." },
+    { "tipo": "conteudo", "numero": "5", "titulo": "Paga só o mínimo da fatura", "texto": "É o caminho mais rápido para a *bola de neve* dos juros." },
+    { "tipo": "lista", "titulo": "Seu resultado", "itens": ["*0 ou 1:* você está no controle", "*2 ou 3:* hora de ajustar o orçamento", "*4 ou 5:* alerta. Segue que eu te ajudo a sair dessa"] },
+    { "tipo": "final", "fundo": "ouro", "titulo": "Quantos você *tem*?", "texto": "Comenta o número aqui embaixo. Sem julgamento." }
+  ],
+  "cover_index": 0, "mode": "rascunho", "auto_add_music": true
+}
