@@ -1,0 +1,48 @@
+# Contexto do projeto: TikTok @grana.descomplicadaa
+
+Este arquivo é a memória do projeto. Leia antes de qualquer tarefa. Atualize ao final de cada mudança importante.
+
+## O canal
+- Conta TikTok: **@grana.descomplicadaa** (nome "Grana Descomplicada"), nicho **finanças pessoais**, público brasileiro.
+- Formato: **carrossel de imagens** (posts de foto), 1 por dia, publicado por volta das **19h** (Brasília).
+- O dono usa **celular Android** (navegador Brave/Chrome), não tem computador no fluxo. Escreva sempre em português, com passos simples para o celular.
+- Objetivo: ganhar seguidores, depois monetizar (produto próprio como planilha, parcerias, Creator Rewards só para vídeos de 1+ minuto).
+
+## Como o sistema funciona
+- Repositório público `leonardobrunotopray-ui/tiktok-carrossel`. Site no GitHub Pages: https://leonardobrunotopray-ui.github.io/tiktok-carrossel/
+- Cada post é uma pasta `posts/AAAA-MM-DD-tema/` com `post.json`. Se tiver `slides`, `bin/gerar.js` (Playwright + `templates/slide.html`) gera `01.jpg`, `02.jpg`… 1080×1920.
+- `bin/postar.js` envia pela **Content Posting API** (photo post, `PULL_FROM_URL` do GitHub Pages). `publicado.json` marca o que já saiu.
+- Workflows (aba Actions):
+  - **Publicar no TikTok** (`publicar.yml`): agenda 5 tentativas por dia (17:07, 17:37, 18:07, 18:37, 19:07 de Brasília) porque o cron do GitHub atrasa 30–90 min. Trava: no máximo 1 post por dia (horário de Brasília). Manual: input `pasta` (vazio = próximo da fila) e `teste`.
+  - **Autorizar TikTok** (`autorizar.yml`): 1ª rodada sem input mostra link (via `autorizar.html`, que decodifica o Client key; o GitHub mascara secrets até em base64, por isso hex invertido); 2ª rodada com `url_retorno` (URL da `callback.html`).
+  - **Atualizar site** (`site.yml`): deploy do Pages; os workflows disparam ele depois de commits do bot.
+- Tokens: `tokens.enc` (AES-256-GCM com o secret `TIKTOK_TOKEN_KEY`), renovados a cada execução.
+- Secrets do repo: `TIKTOK_CLIENT_KEY`, `TIKTOK_CLIENT_SECRET`, `TIKTOK_TOKEN_KEY`. Nunca pedir valores no chat.
+- `aprovar.html`: tela de aprovação (privacidade sem padrão, comentários, conteúdo comercial, consentimento) exigida pelas regras do TikTok. Publicação direta só sai com `aprovacao.json`. Usa um token do GitHub salvo no celular.
+
+## Situação do app no TikTok
+- App "Carrossel Finanças" no portal developers.tiktok.com, usando o **Sandbox "GRANA"** (Client key começa com `sbaw`). Target user: grana.descomplicadaa.
+- Prefixo de URL verificado: `https://leonardobrunotopray-ui.github.io/tiktok-carrossel/` (arquivos `tiktok*.txt` na raiz — não apagar).
+- **Sem auditoria**: publicação direta falha (`unaudited_client_can_only_post_to_private_accounts`). Por isso todos os posts usam **`"mode": "rascunho"`**: chegam em **Caixa de entrada → Notificações do sistema** do app e o dono escolhe a música e publica. Às vezes o TikTok segura o aviso (aconteceu em 27/11); aí reenviar ou mandar as imagens pelo chat.
+- Para sair do Sandbox: gravar vídeo de demonstração usando `aprovar.html` e enviar o App review (texto em inglês já foi redigido na conversa original). Risco de recusa por ser app de uso pessoal.
+
+## Regras de conteúdo (aprendidas com os dados)
+- Semana 1: Reserva 101 views/1 curtida; Gastos invisíveis 120/1/1 seguidor; Teste "pronto para investir" 144/3/1 seguidor (melhor). Média de só **1,9 fotos vistas** por post → as pessoas param na capa. ~95% do tráfego vem do Para Você.
+- Termos que trouxeram busca: "guardar dinheiro", "reserva de emergência ganhando pouco", "gastos financeiros", "investe ou não".
+- Padrão atual (desde 01/12):
+  - Capa com `"fundo": "ouro", "grande": true` (amarela, palavra-chave em tarja via `*asteriscos*`), texto curto e uma curiosidade ("o nº 2 junta R$ 1.378").
+  - 6 a 8 slides, uma ideia por slide, pouco texto. Último slide também `"fundo": "ouro"`.
+  - Chamada de participação: comentar número/escolha/valor; formatos de teste e "escolha antes de arrastar" funcionam melhor.
+  - Palavras buscadas no título e na legenda; 5 hashtags.
+  - `"marca": "@grana.descomplicadaa"`, `"mode": "rascunho"`, `aviso` educativo ("Conteúdo educativo. Não é recomendação…").
+- Conferir toda conta e toda regra citada (leis, FGC, prazos). Não prometer resposta individual nos comentários (não há API para responder); "comenta X" deve prometer um próximo post.
+- Use `R$ ` (não quebra) e `\n` para controlar quebras nos títulos; revise as imagens geradas antes de subir.
+
+## Fila e agenda
+- Publicados: 25/11 a 05/12. Na fila: 06/12 "13º salário", 07/12 "R$ 1 milhão ou 1 centavo dobrando". **A fila acaba em 07/12** — montar a semana de 08/12 em diante após a análise.
+- Análise semanal: todo domingo o dono manda prints do TikTok Studio (visualizações, curtidas, comentários, compartilhamentos, salvamentos, fotos vistas, seguidores). Compare com a semana anterior e ajuste formato/temas.
+- Tarefas agendadas na conta (claude-code-remote): lembrete de análise em 06/12 20h (trig_01TYP7ej1QCuVQudHX8Su5n2); reserva diária de imagens às 18:45 **desligada** a pedido do dono (trig_01AhdjJNdsPzatztabPX5XEL, pode religar).
+
+## Ideias pendentes
+- Parte 3 dos "DÍVIDA" já saiu (01/12). Possível série "mitos do dinheiro", "planilha 50-30-20" como produto quando passar de 1 mil seguidores.
+- Relatório automático de métricas exigiria escopos `video.list`/`user.info.stats` e nova autorização.
