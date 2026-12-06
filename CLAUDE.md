@@ -28,6 +28,8 @@ Este arquivo é a memória do projeto. Leia antes de qualquer tarefa. Atualize a
 
 ## Regras de conteúdo (aprendidas com os dados)
 - Semana 1: Reserva 101 views/1 curtida; Gastos invisíveis 120/1/1 seguidor; Teste "pronto para investir" 144/3/1 seguidor (melhor). Média de só **1,9 fotos vistas** por post → as pessoas param na capa. ~95% do tráfego vem do Para Você.
+- Semana 2 (29/11–05/12): 1,1 mil views (+53%), 16 curtidas, 1 comentário, 1 compartilhamento, 7 visitas ao perfil; 147 seguidores em 06/12. Melhor: "Ganha R$ 3.000? Divide assim" (50-30-20) com 160 views, 29% vindo da **busca** ("organização financeira", "como se organizar financeiramente") e continua crescendo; posts só de Para Você morrem no 1º dia. Fotos vistas seguem 1,5–1,7 (~13% chegam ao fim). Capa amarela ainda não mudou a retenção. Busca também em dívida ("como negociar dívida no Serasa").
+- Posts de 04/12 e 05/12 não foram publicados pelo dono (não aparecem no Studio); reenfileirados como 08/12 e 09/12.
 - Termos que trouxeram busca: "guardar dinheiro", "reserva de emergência ganhando pouco", "gastos financeiros", "investe ou não".
 - Padrão atual (desde 01/12):
   - Capa com `"fundo": "ouro", "grande": true` (amarela, palavra-chave em tarja via `*asteriscos*`), texto curto e uma curiosidade ("o nº 2 junta R$ 1.378").
@@ -39,7 +41,8 @@ Este arquivo é a memória do projeto. Leia antes de qualquer tarefa. Atualize a
 - Use `R$ ` (não quebra) e `\n` para controlar quebras nos títulos; revise as imagens geradas antes de subir.
 
 ## Fila e agenda
-- Publicados: 25/11 a 05/12. Na fila: 06/12 "13º salário", 07/12 "R$ 1 milhão ou 1 centavo dobrando". **A fila acaba em 07/12** — montar a semana de 08/12 em diante após a análise.
+- Publicados: 25/11 a 03/12. Na fila: 06/12 "13º salário", 07/12 "R$ 1 milhão ou 1 centavo dobrando", 08/12 "Ganha pouco? Dá pra guardar" e 09/12 "Reserva ganhando pouco" (reenvios). **A fila acaba em 09/12**.
+- Infoproduto (06/12): ideia de planilha "salário organizado para quem ganha até 2 salários" (50-30-20 adaptado + reserva), ticket baixo, testar demanda no orgânico antes de produzir. Sem link na bio (147 seguidores). Dono não quer aparecer em vídeo por enquanto.
 - Análise semanal: todo domingo o dono manda prints do TikTok Studio (visualizações, curtidas, comentários, compartilhamentos, salvamentos, fotos vistas, seguidores). Compare com a semana anterior e ajuste formato/temas.
 - Tarefas agendadas na conta (claude-code-remote): lembrete de análise em 06/12 20h (trig_01TYP7ej1QCuVQudHX8Su5n2); reserva diária de imagens às 18:45 **desligada** a pedido do dono (trig_01AhdjJNdsPzatztabPX5XEL, pode religar).
 
