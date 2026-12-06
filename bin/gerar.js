@@ -50,9 +50,15 @@ async function main() {
     // remove imagens antigas desta pasta para não sobrar slide a mais
     for (const f of fs.readdirSync(dir)) if (/^\d+\.jpg$/.test(f)) fs.unlinkSync(path.join(dir, f));
     for (let i = 0; i < post.slides.length; i++) {
-      await page.evaluate((d) => { render(d); return document.fonts.ready; }, {
+      await page.evaluate(async (d) => {
+        render(d);
+        await document.fonts.ready;
+        // espera a foto de fundo carregar
+        if (d.slide.foto) await new Promise((ok) => { const im = new Image(); im.onload = im.onerror = ok; im.src = d.base + '/' + d.slide.foto; });
+      }, {
         slide: post.slides[i], indice: i, total: post.slides.length,
         marca: post.marca || '', tema: post.tema || '', aviso: post.aviso || '',
+        base: 'file://' + config.ROOT,
       });
       await page.screenshot({ path: path.join(dir, fileName(i)), type: 'jpeg', quality: 90 });
     }

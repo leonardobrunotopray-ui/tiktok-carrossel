@@ -32,6 +32,16 @@
   body.ouro h1 em{background:var(--fg);color:#f2c14e;padding:0 .14em;border-radius:.1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
   body.grande h1{font-size:150px}
   body.grande .sub{font-size:60px}
+  /* Capa com foto: "foto": "assets/fotos/arquivo.jpg" no slide. Texto no terço de cima, foto aparece embaixo. */
+  .top,.area,.barra,.aviso{z-index:1}
+  body.foto{background:#111 var(--foto) center/cover no-repeat;--fg:#fff;--muted:#fff;--accent:#f2c14e;--accent-fg:#10213a}
+  body.foto::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(0,0,0,.62) 0%,rgba(0,0,0,.25) 38%,rgba(0,0,0,0) 55%,rgba(0,0,0,.35) 100%)}
+  body.foto .area{justify-content:flex-start;top:290px;height:900px}
+  body.foto h1{font-size:112px;color:#fff;text-shadow:0 4px 28px rgba(0,0,0,.55)}
+  body.foto h1 em{background:#f2c14e;color:#10213a;text-shadow:none;padding:0 .14em;border-radius:.1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  body.foto .sub{color:#fff;font-weight:600;text-shadow:0 3px 18px rgba(0,0,0,.7)}
+  body.foto .top{color:#fff;text-shadow:0 2px 10px rgba(0,0,0,.6)}
+  body.foto .barra{background:#f2c14e}
 </style>
 </head>
 <body>
@@ -50,7 +60,8 @@
   function render(d){
     var s=d.slide, t=s.tipo||'conteudo', a=document.getElementById('area'), h='';
     document.getElementById('aviso').textContent='';
-    document.body.className=[d.tema||'',s.fundo||'',s.grande?'grande':''].join(' ').trim();
+    document.body.className=[d.tema||'',s.foto?'foto':(s.fundo||''),s.grande?'grande':''].join(' ').trim();
+    if(s.foto)document.body.style.setProperty('--foto','url("'+(d.base||'')+'/'+s.foto+'")');else document.body.style.removeProperty('--foto');
     document.getElementById('marca').textContent=d.marca||'';
     document.getElementById('pg').textContent=(d.indice+1)+'/'+d.total;
     if(t==='capa'){
