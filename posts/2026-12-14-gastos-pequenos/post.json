@@ -1,0 +1,109 @@
+{
+  "title": "Gastos invisíveis: os pequenos que viram R$ 4 mil por ano",
+  "description": "Gastos invisíveis que parecem pequenos e viram mais de R$ 4 mil por ano: café na rua, lanche e corrida por app. Qual é o seu? #gastosinvisiveis #comoeconomizar #guardardinheiro #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "titulo": "Gastos de \"só R$ 10\" que viram\n*R$ 4 mil por ano*",
+      "nota_titulo": "Por ano",
+      "linhas": [
+        [
+          "Café na rua",
+          "R$ 1.680"
+        ],
+        [
+          "Lanche 2x por semana",
+          "R$ 1.440"
+        ],
+        [
+          "Corrida por app",
+          "R$ 960"
+        ]
+      ],
+      "total": [
+        "Total",
+        "R$ 4.080"
+      ],
+      "rodape": "E ninguém sente sair.",
+      "tipo": "notas",
+      "data": "14 de dezembro de 2026"
+    },
+    {
+      "titulo": "Café:\n*R$ 7 x 20 dias*",
+      "nota_titulo": "Café na rua",
+      "linhas": [
+        [
+          "Por mês",
+          "R$ 140"
+        ],
+        [
+          "Por ano",
+          "R$ 1.680"
+        ]
+      ],
+      "rodape": "Café de casa na garrafinha\ncorta quase tudo isso.",
+      "tipo": "notas",
+      "data": "14 de dezembro de 2026"
+    },
+    {
+      "titulo": "Lanche:\n*R$ 15 x 8 por mês*",
+      "nota_titulo": "Lanche",
+      "linhas": [
+        [
+          "Por mês",
+          "R$ 120"
+        ],
+        [
+          "Por ano",
+          "R$ 1.440"
+        ]
+      ],
+      "rodape": "Levando de casa 1 das 2 vezes:\n*R$ 720 por ano* de volta.",
+      "tipo": "notas",
+      "data": "14 de dezembro de 2026"
+    },
+    {
+      "titulo": "Corrida:\n*R$ 20 x 4 por mês*",
+      "nota_titulo": "App de corrida",
+      "linhas": [
+        [
+          "Por mês",
+          "R$ 80"
+        ],
+        [
+          "Por ano",
+          "R$ 960"
+        ]
+      ],
+      "rodape": "Trocando 2 delas por ônibus:\n*R$ 480 por ano* de volta.",
+      "tipo": "notas",
+      "data": "14 de dezembro de 2026"
+    },
+    {
+      "titulo": "Qual desses\né o *seu*?",
+      "nota_titulo": "Meu vazamento",
+      "linhas": [
+        [
+          "Café",
+          ""
+        ],
+        [
+          "Lanche",
+          ""
+        ],
+        [
+          "Corrida",
+          ""
+        ]
+      ],
+      "rodape": "Comenta *CAFÉ*, *LANCHE* ou *CORRIDA*.",
+      "tipo": "notas",
+      "data": "14 de dezembro de 2026",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}

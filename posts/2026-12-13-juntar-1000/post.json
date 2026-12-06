@@ -1,0 +1,125 @@
+{
+  "title": "Como juntar R$ 1.000 guardando pouco: quanto tempo leva",
+  "description": "Como juntar dinheiro ganhando pouco: quanto tempo leva pra chegar em R$ 1.000 guardando R$ 5 por dia, R$ 10 por dia ou R$ 100 por mês. Escolhe o seu antes de arrastar. #guardardinheiro #reservadeemergencia #comoeconomizar #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "titulo": "Quanto tempo pra juntar\n*R$ 1.000* guardando pouco?",
+      "nota_titulo": "Meta: R$ 1.000",
+      "linhas": [
+        [
+          "R$ 5 por dia",
+          "7 meses"
+        ],
+        [
+          "R$ 10 por dia",
+          "4 meses"
+        ],
+        [
+          "R$ 50 por semana",
+          "5 meses"
+        ],
+        [
+          "R$ 100 por mês",
+          "10 meses"
+        ]
+      ],
+      "rodape": "Escolhe o seu *antes de arrastar*.",
+      "tipo": "notas",
+      "data": "13 de dezembro de 2026"
+    },
+    {
+      "titulo": "R$ 5 por dia\n*de onde?*",
+      "nota_titulo": "Troca 1 por dia",
+      "linhas": [
+        [
+          "Café na rua",
+          "R$ 6"
+        ],
+        [
+          "Refri do almoço",
+          "R$ 5"
+        ],
+        [
+          "Taxa de entrega",
+          "R$ 7"
+        ]
+      ],
+      "rodape": "Trocar *um* desses por dia\njá paga a meta.",
+      "tipo": "notas",
+      "data": "13 de dezembro de 2026"
+    },
+    {
+      "titulo": "Onde deixar\no *dinheiro*",
+      "nota_titulo": "Reserva precisa de",
+      "linhas": [
+        [
+          "Render todo dia",
+          ""
+        ],
+        [
+          "Garantia do FGC",
+          ""
+        ],
+        [
+          "Resgate na hora",
+          ""
+        ]
+      ],
+      "rodape": "Parado na conta sem render, não.\nTravado em investimento longo, também não.",
+      "tipo": "notas",
+      "data": "13 de dezembro de 2026"
+    },
+    {
+      "titulo": "O truque que\n*funciona*",
+      "nota_titulo": "Dia do pagamento",
+      "linhas": [
+        [
+          "Salário caiu",
+          ""
+        ],
+        [
+          "Separa a reserva na hora",
+          ""
+        ],
+        [
+          "Vive o mês com o resto",
+          ""
+        ]
+      ],
+      "rodape": "Guardar no fim do mês não funciona:\nno fim do mês *nunca sobra*.",
+      "tipo": "notas",
+      "data": "13 de dezembro de 2026"
+    },
+    {
+      "titulo": "Qual você\n*escolheu*?",
+      "nota_titulo": "Minha meta",
+      "linhas": [
+        [
+          "R$ 5 por dia",
+          ""
+        ],
+        [
+          "R$ 10 por dia",
+          ""
+        ],
+        [
+          "R$ 50 por semana",
+          ""
+        ],
+        [
+          "R$ 100 por mês",
+          ""
+        ]
+      ],
+      "rodape": "Comenta *5*, *10*, *50* ou *100*.",
+      "tipo": "notas",
+      "data": "13 de dezembro de 2026",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}

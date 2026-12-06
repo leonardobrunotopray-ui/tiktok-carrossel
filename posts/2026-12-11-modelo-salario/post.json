@@ -1,0 +1,129 @@
+{
+  "title": "Como organizar o salário: modelo 70-10-10-10 pra quem ganha pouco",
+  "description": "Como organizar o salário ganhando pouco: o modelo da lista pra você copiar. Troca R$ 1.800 pelo seu salário e faz as contas. Comenta PLANILHA se quer a versão que calcula sozinha. #organizacaofinanceira #comoorganizarosalario #financaspessoais #educacaofinanceira #salario",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "titulo": "O modelo pra organizar\no salário. *Copia.*",
+      "nota_titulo": "Salário: R$ 1.800",
+      "linhas": [
+        [
+          "Essenciais (até 70%)",
+          "R$ 1.260"
+        ],
+        [
+          "Reserva (10%)",
+          "R$ 180"
+        ],
+        [
+          "Dívidas/imprevistos (10%)",
+          "R$ 180"
+        ],
+        [
+          "Lazer (10%)",
+          "R$ 180"
+        ]
+      ],
+      "total": [
+        "Total",
+        "R$ 1.800"
+      ],
+      "rodape": "Troca R$ 1.800 pelo *seu* salário.",
+      "tipo": "notas",
+      "data": "11 de dezembro de 2026"
+    },
+    {
+      "titulo": "Essenciais:\n*até R$ 1.260*",
+      "nota_titulo": "O básico do mês",
+      "linhas": [
+        [
+          "Aluguel",
+          "R$ 600"
+        ],
+        [
+          "Mercado",
+          "R$ 400"
+        ],
+        [
+          "Luz + água",
+          "R$ 140"
+        ],
+        [
+          "Ônibus",
+          "R$ 120"
+        ]
+      ],
+      "total": [
+        "Total",
+        "R$ 1.260"
+      ],
+      "rodape": "Passou de 70%? O corte começa\npor mercado e contas.",
+      "tipo": "notas",
+      "data": "11 de dezembro de 2026"
+    },
+    {
+      "titulo": "Por que *70%*\ne não 50%?",
+      "nota_titulo": "Qual regra usar",
+      "linhas": [
+        [
+          "50-30-20",
+          "salário maior"
+        ],
+        [
+          "70-10-10-10",
+          "salário apertado"
+        ]
+      ],
+      "rodape": "Ganhando pouco, o básico já come mais da metade. Fingir que não é o que faz a conta não fechar.",
+      "tipo": "notas",
+      "data": "11 de dezembro de 2026"
+    },
+    {
+      "titulo": "Os 3 potes\nde *10%*",
+      "nota_titulo": "R$ 180 cada",
+      "linhas": [
+        [
+          "Reserva",
+          "R$ 180"
+        ],
+        [
+          "Dívidas/imprevistos",
+          "R$ 180"
+        ],
+        [
+          "Lazer sem culpa",
+          "R$ 180"
+        ]
+      ],
+      "rodape": "Só o pote da reserva, em 1 ano:\n*R$ 2.160*.",
+      "tipo": "notas",
+      "data": "11 de dezembro de 2026"
+    },
+    {
+      "titulo": "Quer isso numa\n*planilha*?",
+      "nota_titulo": "Planilha que calcula sozinha",
+      "linhas": [
+        [
+          "Você digita o salário",
+          ""
+        ],
+        [
+          "Ela divide nos 4 potes",
+          ""
+        ],
+        [
+          "E mostra quanto sobra",
+          ""
+        ]
+      ],
+      "rodape": "Comenta *PLANILHA*. Se juntar bastante, eu monto e mostro num próximo post.",
+      "tipo": "notas",
+      "data": "11 de dezembro de 2026",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}

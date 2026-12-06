@@ -1,0 +1,124 @@
+{
+  "title": "Como negociar dívida: olha o total, não a parcela",
+  "description": "Como negociar dívida no Serasa ou no banco sem cair na parcela que parece barata. Exemplo pra você copiar antes de fechar acordo. #negociardivida #serasa #dividas #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "titulo": "Quase aceitei o 1º acordo.\n*Ainda bem que anotei.*",
+      "nota_titulo": "Dívida do cartão: R$ 2.400",
+      "linhas": [
+        [
+          "24x de R$ 120",
+          "R$ 2.880"
+        ],
+        [
+          "6x de R$ 230",
+          "R$ 1.380"
+        ],
+        [
+          "À vista",
+          "R$ 1.100"
+        ]
+      ],
+      "riscar": [
+        0
+      ],
+      "rodape": "A parcela menor custava\n*R$ 1.500 a mais*.",
+      "tipo": "notas",
+      "data": "12 de dezembro de 2026"
+    },
+    {
+      "titulo": "Regra 1: olha o *total*,\nnão a parcela",
+      "nota_titulo": "Conta rápida",
+      "linhas": [
+        [
+          "24 x R$ 120",
+          "R$ 2.880"
+        ],
+        [
+          "6 x R$ 230",
+          "R$ 1.380"
+        ],
+        [
+          "Diferença",
+          "R$ 1.500"
+        ]
+      ],
+      "rodape": "Parcela baixa quase sempre\nesconde *prazo longo*.",
+      "tipo": "notas",
+      "data": "12 de dezembro de 2026"
+    },
+    {
+      "titulo": "Regra 2: só aceita\nparcela que *cabe*",
+      "nota_titulo": "Meu mês",
+      "linhas": [
+        [
+          "Salário",
+          "R$ 1.800"
+        ],
+        [
+          "Gastos fixos",
+          "R$ 1.550"
+        ],
+        [
+          "Sobra",
+          "R$ 250"
+        ]
+      ],
+      "total": [
+        "Parcela máxima",
+        "R$ 230"
+      ],
+      "rodape": "Atrasou o acordo? Ele pode cair\ne a dívida volta inteira.",
+      "tipo": "notas",
+      "data": "12 de dezembro de 2026"
+    },
+    {
+      "titulo": "Regra 3: onde ver\nas *ofertas*",
+      "nota_titulo": "Onde procurar",
+      "linhas": [
+        [
+          "Serasa Limpa Nome",
+          ""
+        ],
+        [
+          "App do próprio banco",
+          ""
+        ],
+        [
+          "Registrato (Banco Central)",
+          ""
+        ]
+      ],
+      "rodape": "Consultar é grátis. Desconfia de quem cobra pra *limpar seu nome*.",
+      "tipo": "notas",
+      "data": "12 de dezembro de 2026"
+    },
+    {
+      "titulo": "Antes de fechar\nqualquer *acordo*",
+      "nota_titulo": "Checklist",
+      "linhas": [
+        [
+          "1. Somar o total de cada oferta",
+          ""
+        ],
+        [
+          "2. Ver se a parcela cabe",
+          ""
+        ],
+        [
+          "3. Pedir desconto à vista",
+          ""
+        ]
+      ],
+      "rodape": "Comenta *PARCELA* que num próximo post eu mostro como calcular quanto cabe no seu salário.",
+      "tipo": "notas",
+      "data": "12 de dezembro de 2026",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}
