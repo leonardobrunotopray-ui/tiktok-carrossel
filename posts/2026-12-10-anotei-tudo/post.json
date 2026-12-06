@@ -1,0 +1,29 @@
+{
+  "title": "Como organizar o salário: anotei tudo e achei R$ 300 vazando",
+  "description": "Como organizar o salário ganhando R$ 1.800: anotei todos os gastos do mês e achei R$ 300 vazando em delivery e assinaturas. Exemplo pra você copiar 👇 Comenta LISTA que no próximo post eu mostro o modelo. #organizacaofinanceira #comoeconomizar #financaspessoais #educacaofinanceira #salario",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    { "tipo": "notas", "data": "5 de dezembro de 2026", "nota_titulo": "Salário: R$ 1.800",
+      "linhas": [["Aluguel","R$ 650"],["Mercado","R$ 450"],["Luz + água","R$ 150"],["Ônibus","R$ 120"],["Celular","R$ 50"],["Delivery","R$ 210"],["Apps e assinaturas","R$ 90"]],
+      "riscar": [5,6], "total": ["Sobrou","R$ 80"], "rodape": "cortando os 2 riscados: *sobra R$ 380*",
+      "titulo": "Anotei TUDO que gastei.\n*Achei R$ 300 vazando.*" },
+    { "tipo": "notas", "data": "5 de dezembro de 2026", "nota_titulo": "Delivery do mês",
+      "linhas": [["Lanche de sexta (4x)","R$ 140"],["Açaí (2x)","R$ 50"],["Taxas de entrega","R$ 20"]],
+      "total": ["Total","R$ 210"], "rodape": "Nenhum foi fome de verdade, foi preguiça.\nLanche de sexta agora é feito em casa.",
+      "titulo": "Vazamento 1:\n*R$ 210 em delivery*" },
+    { "tipo": "notas", "data": "5 de dezembro de 2026", "nota_titulo": "Assinaturas",
+      "linhas": [["Streaming 1","R$ 40"],["Streaming 2","R$ 30"],["App que eu nem abro","R$ 20"]],
+      "riscar": [0,1,2], "total": ["Total","R$ 90"], "rodape": "Cancelei os 3. Quando quero ver algo,\nassino *só 1 mês* e cancelo de novo.",
+      "titulo": "Vazamento 2:\n*R$ 90 em assinaturas*" },
+    { "tipo": "notas", "data": "5 de dezembro de 2026", "nota_titulo": "Sobra: R$ 380",
+      "linhas": [["Reserva de emergência","R$ 200"],["Imprevistos do mês","R$ 100"],["Lazer sem culpa","R$ 80"]],
+      "total": ["Total","R$ 380"], "rodape": "Só a reserva, em 1 ano: *R$ 2.400*.",
+      "titulo": "O que eu fiz\ncom a *sobra*" },
+    { "tipo": "notas", "data": "5 de dezembro de 2026", "nota_titulo": "Pra fazer hoje",
+      "linhas": [["1. Anotar todo gasto por 1 mês",""],["2. Riscar o que não fez falta",""],["3. Dar um destino pra sobra",""]],
+      "rodape": "Comenta *LISTA* que no próximo post eu mostro o modelo pra você copiar.", "mostrar_aviso": true,
+      "titulo": "Faz a sua\n*lista* hoje." }
+  ],
+  "cover_index": 0, "mode": "rascunho", "auto_add_music": true
+}

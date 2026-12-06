@@ -37,11 +37,12 @@ Este arquivo é a memória do projeto. Leia antes de qualquer tarefa. Atualize a
   - Chamada de participação: comentar número/escolha/valor; formatos de teste e "escolha antes de arrastar" funcionam melhor.
   - Palavras buscadas no título e na legenda; 5 hashtags.
   - `"marca": "@grana.descomplicadaa"`, `"mode": "rascunho"`, `aviso` educativo ("Conteúdo educativo. Não é recomendação…").
+- **Teste a partir de 10/12: estilo "bloco de notas"** (`"tipo": "notas"` em todos os slides; campos titulo, nota_titulo, data, linhas, riscar, total, rodape, mostrar_aviso no último). 4–5 slides, título com termo de busca, legenda diz "exemplo pra você copiar". Chamada "comenta LISTA" testa demanda pela planilha (meta: 5+ comentários na semana). Também existe capa com foto (`"foto": "assets/fotos/x.jpg"`), mas o dono preferiu testar só notas; foto de IA exige selo de IA no TikTok.
 - Conferir toda conta e toda regra citada (leis, FGC, prazos). Não prometer resposta individual nos comentários (não há API para responder); "comenta X" deve prometer um próximo post.
 - Use `R$ ` (não quebra) e `\n` para controlar quebras nos títulos; revise as imagens geradas antes de subir.
 
 ## Fila e agenda
-- Publicados: 25/11 a 03/12. Na fila: 06/12 "13º salário", 07/12 "R$ 1 milhão ou 1 centavo dobrando", 08/12 "Ganha pouco? Dá pra guardar" e 09/12 "Reserva ganhando pouco" (reenvios). **A fila acaba em 09/12**.
+- Publicados: 25/11 a 03/12. Na fila: 06/12 "13º salário", 07/12 "R$ 1 milhão ou 1 centavo dobrando", 08/12 "Ganha pouco? Dá pra guardar" e 09/12 "Reserva ganhando pouco" (reenvios). 10/12 "Anotei tudo e achei R$ 300 vazando" (1º no estilo notas). **A fila acaba em 10/12**.
 - Infoproduto (06/12): ideia de planilha "salário organizado para quem ganha até 2 salários" (50-30-20 adaptado + reserva), ticket baixo, testar demanda no orgânico antes de produzir. Sem link na bio (147 seguidores). Dono não quer aparecer em vídeo por enquanto.
 - Análise semanal: todo domingo o dono manda prints do TikTok Studio (visualizações, curtidas, comentários, compartilhamentos, salvamentos, fotos vistas, seguidores). Compare com a semana anterior e ajuste formato/temas.
 - Tarefas agendadas na conta (claude-code-remote): lembrete de análise em 06/12 20h (trig_01TYP7ej1QCuVQudHX8Su5n2); reserva diária de imagens às 18:45 **desligada** a pedido do dono (trig_01AhdjJNdsPzatztabPX5XEL, pode religar).

@@ -55,6 +55,11 @@
   .nt-l.r span{text-decoration:line-through;color:#8a8a8e}
   .nt-tot{display:flex;justify-content:space-between;font:800 54px/1.5 Inter,"DejaVu Sans",sans-serif;border-top:3px solid #1d1d1f;margin-top:16px;padding-top:10px}
   .nt-rod{font:400 42px/1.4 Inter,"DejaVu Sans",sans-serif;color:#1d1d1f;margin-top:22px}
+  body.nt-big .nt-tit{font-size:80px}
+  body.nt-big .nt-l{font-size:58px;line-height:1.6}
+  body.nt-big .nt-tot{font-size:64px}
+  body.nt-big .nt-rod{font-size:50px;margin-top:30px}
+  .nt-av{font:400 28px/1.4 Inter,"DejaVu Sans",sans-serif;color:#8a8a8e;margin-top:30px}
   .nt-over{position:absolute;left:72px;right:72px;top:190px;font:900 84px/1.1 Archivo,"DejaVu Sans",sans-serif;color:#10213a;text-wrap:balance}
   .nt-over em{font-style:normal;background:#f2c14e;padding:0 .12em;border-radius:.1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
 </style>
@@ -80,7 +85,7 @@
     document.getElementById('marca').textContent=d.marca||'';
     document.getElementById('pg').textContent=(d.indice+1)+'/'+d.total;
     if(t==='notas'){
-      document.body.className='notas';
+      document.body.className='notas'+((s.linhas||[]).length<=4?' nt-big':'');
       var L=(s.linhas||[]).map(function(l,i){return '<div class="nt-l'+((s.riscar||[]).indexOf(i)>=0?' r':'')+'"><span>'+fmt(l[0])+'</span><span>'+fmt(l[1])+'</span></div>'}).join('');
       a.innerHTML='';
       var w=document.getElementById('extra'); if(!w){w=document.createElement('div');w.id='extra';document.body.appendChild(w);}
@@ -88,7 +93,7 @@
         '<div class="nt-bar"><span>&#8249; Notas</span><span>&#8943;</span></div>'+
         '<div class="nt"><div class="nt-data">'+esc(s.data||'')+'</div><div class="nt-tit">'+fmt(s.nota_titulo||'')+'</div>'+L+
         (s.total?'<div class="nt-tot"><span>'+fmt(s.total[0])+'</span><span>'+fmt(s.total[1])+'</span></div>':'')+
-        (s.rodape?'<div class="nt-rod">'+fmt(s.rodape)+'</div>':'')+'</div>'+
+        (s.rodape?'<div class="nt-rod">'+fmt(s.rodape)+'</div>':'')+(s.mostrar_aviso&&d.aviso?'<div class="nt-av">'+esc(d.aviso)+'</div>':'')+'</div>'+
         (s.titulo?'<div class="nt-over">'+fmtTitle(s.titulo)+'</div>':'');
       return;
     }
