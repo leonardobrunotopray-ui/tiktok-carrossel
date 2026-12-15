@@ -1,0 +1,100 @@
+{
+  "title": "Teste: sua vida financeira está organizada? Responde SIM ou NÃO",
+  "description": "Teste rápido de organização financeira: responde SIM ou NÃO em cada pergunta e conta quantos SIM antes de arrastar. #organizacaofinanceira #comoseorganizarfinanceiramente #financaspessoais #educacaofinanceira #dinheiro",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "titulo": "Responde SIM ou NÃO:\n*sua grana tá organizada?*",
+      "nota_titulo": "Teste",
+      "linhas": [
+        [
+          "1. Sei quanto gastei mês passado",
+          ""
+        ],
+        [
+          "2. Tenho algum dinheiro guardado",
+          ""
+        ],
+        [
+          "3. Não pago juros de cartão",
+          ""
+        ],
+        [
+          "4. Sei quando cada conta vence",
+          ""
+        ],
+        [
+          "5. Guardo antes de gastar",
+          ""
+        ]
+      ],
+      "rodape": "Conta quantos SIM *antes de arrastar*.",
+      "tipo": "notas",
+      "data": "20 de dezembro de 2026"
+    },
+    {
+      "titulo": "Seu\n*resultado*",
+      "nota_titulo": "Quantos SIM?",
+      "linhas": [
+        [
+          "0 a 1",
+          "começa pela lista"
+        ],
+        [
+          "2 a 3",
+          "falta pouco"
+        ],
+        [
+          "4 a 5",
+          "tá no caminho"
+        ]
+      ],
+      "rodape": "Ninguém começa no 5.\nO importante é *sair do 0*.",
+      "tipo": "notas",
+      "data": "20 de dezembro de 2026"
+    },
+    {
+      "titulo": "Fez 0 ou 1?\n*Começa por aqui*",
+      "nota_titulo": "Essa semana",
+      "linhas": [
+        [
+          "Anota todo gasto por 7 dias",
+          ""
+        ],
+        [
+          "No domingo, soma tudo",
+          ""
+        ]
+      ],
+      "rodape": "Só isso já te tira do 0.",
+      "tipo": "notas",
+      "data": "20 de dezembro de 2026"
+    },
+    {
+      "titulo": "Quantos SIM\nvocê *fez*?",
+      "nota_titulo": "Meu resultado",
+      "linhas": [
+        [
+          "0 a 1",
+          ""
+        ],
+        [
+          "2 a 3",
+          ""
+        ],
+        [
+          "4 a 5",
+          ""
+        ]
+      ],
+      "rodape": "Comenta o número: *0 a 5*.",
+      "tipo": "notas",
+      "data": "20 de dezembro de 2026",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}

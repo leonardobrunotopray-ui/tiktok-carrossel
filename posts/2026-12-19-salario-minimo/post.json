@@ -1,0 +1,117 @@
+{
+  "title": "Como se organizar financeiramente ganhando um salário mínimo",
+  "description": "Como se organizar financeiramente ganhando um salário mínimo (R$ 1.621 em 2026): uma divisão possível pra copiar. Cabe no seu mês? #organizacaofinanceira #salariominimo #comoorganizarosalario #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "titulo": "Ganho 1 salário mínimo.\n*Divido assim.*",
+      "nota_titulo": "Salário: R$ 1.621",
+      "linhas": [
+        [
+          "Essenciais (70%)",
+          "R$ 1.135"
+        ],
+        [
+          "Reserva (10%)",
+          "R$ 162"
+        ],
+        [
+          "Dívidas/imprevistos (10%)",
+          "R$ 162"
+        ],
+        [
+          "Lazer (10%)",
+          "R$ 162"
+        ]
+      ],
+      "total": [
+        "Total",
+        "R$ 1.621"
+      ],
+      "rodape": "Cabe no seu mês? Responde *antes de arrastar*.",
+      "tipo": "notas",
+      "data": "19 de dezembro de 2026"
+    },
+    {
+      "titulo": "Essenciais:\n*R$ 1.135*",
+      "nota_titulo": "O básico",
+      "linhas": [
+        [
+          "Aluguel",
+          "R$ 550"
+        ],
+        [
+          "Mercado",
+          "R$ 350"
+        ],
+        [
+          "Luz + água",
+          "R$ 130"
+        ],
+        [
+          "Transporte",
+          "R$ 105"
+        ]
+      ],
+      "total": [
+        "Total",
+        "R$ 1.135"
+      ],
+      "rodape": "Passou disso? O corte começa\npor mercado e contas.",
+      "tipo": "notas",
+      "data": "19 de dezembro de 2026"
+    },
+    {
+      "titulo": "O aluguel\n*come tudo*?",
+      "nota_titulo": "Começa menor",
+      "linhas": [
+        [
+          "Reserva de 5%",
+          "R$ 81"
+        ]
+      ],
+      "rodape": "Pouco, mas *todo mês*.\nEm 1 ano: quase R$ 1.000.",
+      "tipo": "notas",
+      "data": "19 de dezembro de 2026"
+    },
+    {
+      "titulo": "Usa o valor que\n*cai na conta*",
+      "nota_titulo": "Bruto x líquido",
+      "linhas": [
+        [
+          "Bruto",
+          "antes dos descontos"
+        ],
+        [
+          "Líquido",
+          "o que cai na conta"
+        ]
+      ],
+      "rodape": "Se tem desconto de INSS,\nfaz a conta com o *líquido*.",
+      "tipo": "notas",
+      "data": "19 de dezembro de 2026"
+    },
+    {
+      "titulo": "Cabe no\nseu *mês*?",
+      "nota_titulo": "Minha resposta",
+      "linhas": [
+        [
+          "Cabe",
+          ""
+        ],
+        [
+          "Não cabe",
+          ""
+        ]
+      ],
+      "rodape": "Comenta *CABE* ou *NÃO CABE*.",
+      "tipo": "notas",
+      "data": "19 de dezembro de 2026",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}

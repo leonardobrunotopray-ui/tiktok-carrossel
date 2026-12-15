@@ -1,0 +1,121 @@
+{
+  "title": "Serasa negociação: dívida de R$ 1.000, qual acordo você pega?",
+  "description": "Negociação de dívida no Serasa: com uma dívida de R$ 1.000, qual acordo vale mais a pena? À vista, 3x, 10x ou 24x. Escolhe antes de arrastar. #serasa #negociardivida #dividas #limparnome #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "titulo": "Dívida de R$ 1.000 no Serasa.\n*Qual acordo você pega?*",
+      "nota_titulo": "Ofertas",
+      "linhas": [
+        [
+          "1. À vista",
+          "R$ 300"
+        ],
+        [
+          "2. 3x de R$ 120",
+          "R$ 360"
+        ],
+        [
+          "3. 10x de R$ 50",
+          "R$ 500"
+        ],
+        [
+          "4. 24x de R$ 30",
+          "R$ 720"
+        ]
+      ],
+      "rodape": "Escolhe *antes de arrastar*.",
+      "tipo": "notas",
+      "data": "17 de dezembro de 2026"
+    },
+    {
+      "titulo": "A parcela leve\n*sai cara*",
+      "nota_titulo": "Conta",
+      "linhas": [
+        [
+          "24x de R$ 30",
+          "R$ 720"
+        ],
+        [
+          "À vista",
+          "R$ 300"
+        ]
+      ],
+      "total": [
+        "Você paga a mais",
+        "R$ 420"
+      ],
+      "rodape": "R$ 30 parece pouco, mas dura *2 anos*.",
+      "tipo": "notas",
+      "data": "17 de dezembro de 2026"
+    },
+    {
+      "titulo": "Então à vista\né *sempre* melhor?",
+      "nota_titulo": "Só se",
+      "linhas": [
+        [
+          "Não usar o dinheiro do aluguel",
+          ""
+        ],
+        [
+          "Não zerar a reserva toda",
+          ""
+        ]
+      ],
+      "rodape": "Se não dá, pega o *menor prazo*\nque cabe no mês.",
+      "tipo": "notas",
+      "data": "17 de dezembro de 2026"
+    },
+    {
+      "titulo": "Cuidado com\n*golpe*",
+      "nota_titulo": "Antes de pagar",
+      "linhas": [
+        [
+          "Negocia no app ou site oficial",
+          ""
+        ],
+        [
+          "Confere o boleto antes de pagar",
+          ""
+        ],
+        [
+          "Ninguém cobra pra limpar nome",
+          ""
+        ]
+      ],
+      "rodape": "Desconfia de link que chegou por mensagem.",
+      "tipo": "notas",
+      "data": "17 de dezembro de 2026"
+    },
+    {
+      "titulo": "Qual você\n*escolheu*?",
+      "nota_titulo": "Meu acordo",
+      "linhas": [
+        [
+          "1. À vista",
+          ""
+        ],
+        [
+          "2. 3x",
+          ""
+        ],
+        [
+          "3. 10x",
+          ""
+        ],
+        [
+          "4. 24x",
+          ""
+        ]
+      ],
+      "rodape": "Comenta *1*, *2*, *3* ou *4*.",
+      "tipo": "notas",
+      "data": "17 de dezembro de 2026",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}
