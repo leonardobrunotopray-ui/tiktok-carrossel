@@ -1,0 +1,133 @@
+{
+  "title": "Como calcular a parcela que cabe no salário antes de negociar dívida",
+  "description": "Como calcular quanto de parcela cabe no seu salário antes de negociar dívida: 3 passos pra não atrasar o acordo. Exemplo pra você copiar (o post prometido no de negociar dívida). #negociardivida #dividas #organizacaofinanceira #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "titulo": "Quanto de *parcela*\ncabe no seu salário?",
+      "nota_titulo": "Salário: R$ 2.200",
+      "linhas": [
+        [
+          "Gastos fixos",
+          "R$ 1.800"
+        ],
+        [
+          "Sobra",
+          "R$ 400"
+        ],
+        [
+          "Folga (20% da sobra)",
+          "R$ 80"
+        ]
+      ],
+      "total": [
+        "Parcela máxima",
+        "R$ 320"
+      ],
+      "rodape": "3 passos pra fazer a sua *antes de assinar acordo*.",
+      "tipo": "notas",
+      "data": "15 de dezembro de 2026"
+    },
+    {
+      "titulo": "Passo 1:\nsoma os *fixos*",
+      "nota_titulo": "Fixos do mês",
+      "linhas": [
+        [
+          "Aluguel",
+          "R$ 700"
+        ],
+        [
+          "Mercado",
+          "R$ 550"
+        ],
+        [
+          "Luz + água",
+          "R$ 180"
+        ],
+        [
+          "Transporte",
+          "R$ 200"
+        ],
+        [
+          "Celular + internet",
+          "R$ 120"
+        ],
+        [
+          "Farmácia",
+          "R$ 50"
+        ]
+      ],
+      "total": [
+        "Total",
+        "R$ 1.800"
+      ],
+      "rodape": "Usa a média dos últimos 3 meses, não o mês bom.",
+      "tipo": "notas",
+      "data": "15 de dezembro de 2026"
+    },
+    {
+      "titulo": "Passo 2:\nvê o que *sobra*",
+      "nota_titulo": "Conta",
+      "linhas": [
+        [
+          "Salário",
+          "R$ 2.200"
+        ],
+        [
+          "Fixos",
+          "- R$ 1.800"
+        ]
+      ],
+      "total": [
+        "Sobra",
+        "R$ 400"
+      ],
+      "rodape": "Se não sobra nada, o 1º passo\né cortar, não parcelar.",
+      "tipo": "notas",
+      "data": "15 de dezembro de 2026"
+    },
+    {
+      "titulo": "Passo 3:\ndeixa *folga*",
+      "nota_titulo": "Sobra: R$ 400",
+      "linhas": [
+        [
+          "Folga (20%)",
+          "R$ 80"
+        ]
+      ],
+      "total": [
+        "Parcela máxima",
+        "R$ 320"
+      ],
+      "rodape": "Sem folga, o 1º imprevisto\nvira *atraso no acordo*.",
+      "tipo": "notas",
+      "data": "15 de dezembro de 2026"
+    },
+    {
+      "titulo": "Faz a sua\n*conta* hoje",
+      "nota_titulo": "Checklist",
+      "linhas": [
+        [
+          "1. Somar os fixos",
+          ""
+        ],
+        [
+          "2. Salário menos fixos",
+          ""
+        ],
+        [
+          "3. Tirar 20% de folga",
+          ""
+        ]
+      ],
+      "rodape": "Comenta *FIZ* quando fizer a sua.",
+      "mostrar_aviso": true,
+      "tipo": "notas",
+      "data": "15 de dezembro de 2026"
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}
