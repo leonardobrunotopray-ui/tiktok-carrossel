@@ -2,7 +2,7 @@
 <html lang="pt-BR">
 <head>
 <meta charset="utf-8">
-<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600&display=block">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Archivo:wght@500;700;800;900&family=Inter:wght@400;500;600;800&display=block">
 <style>
   /* Slide 1080x1920 (9:16). Texto fica nos 70% de cima: a parte de baixo e a direita ficam sob a legenda e os botões do TikTok. */
   :root{--bg:#0f2038;--bg2:#16304f;--fg:#f4f1e8;--muted:#a9b6c8;--accent:#f2c14e;--accent-fg:#1a1405;--line:rgba(255,255,255,.14)}
@@ -62,6 +62,34 @@
   .nt-av{font:400 28px/1.4 Inter,"DejaVu Sans",sans-serif;color:#8a8a8e;margin-top:30px}
   .nt-over{position:absolute;left:72px;right:72px;top:190px;font:900 84px/1.1 Archivo,"DejaVu Sans",sans-serif;color:#10213a;text-wrap:balance}
   .nt-over em{font-style:normal;background:#f2c14e;padding:0 .12em;border-radius:.1em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  /* Tipo "verde" (visual do Claude Design). Campos: kicker, titulo (*destaque*), tabela {cab:[a,b], linhas:[[a,b]], total:[a,b]}, checks:[...], grade:[[n,txt]], barras:true, frase, texto, mostrar_aviso */
+  body.verde{background:#0E3B2C}
+  body.verde .top,body.verde .barra,body.verde .area,body.verde .aviso{display:none}
+  .vd{position:absolute;inset:0;box-sizing:border-box;padding:200px 90px 380px;display:flex;flex-direction:column;justify-content:center;gap:56px;color:#FBF7EC;font-family:Inter,"DejaVu Sans",sans-serif}
+  .vd-top{position:absolute;top:110px;left:90px;right:90px;display:flex;justify-content:space-between;font:600 30px/1 Inter,sans-serif;color:#CFE3D6}
+  .vd-k{font:800 34px/1 Inter,sans-serif;letter-spacing:4px;color:#F2C14E}
+  .vd h1{margin:0;font:400 100px/1.05 "Archivo Black",Archivo,sans-serif;letter-spacing:-1px}
+  .vd h1.capa{font-size:104px}
+  .hl,.vd h1 em{font-style:normal;background:#F2C14E;color:#0E3B2C;padding:0 .12em;border-radius:.08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  .vd-card{background:#FBF7EC;color:#0E3B2C;border-radius:36px;padding:44px 48px;display:flex;flex-direction:column}
+  .vd-cab{display:flex;justify-content:space-between;font:600 32px/1.2 Inter,sans-serif;color:#4D6B5E;padding-bottom:14px;border-bottom:3px solid #0E3B2C}
+  .vd-l{display:flex;justify-content:space-between;align-items:baseline;gap:24px;font:400 48px/1.2 Inter,sans-serif;padding:18px 0;border-bottom:2px solid #DCD6C4}
+  .vd-l:last-child{border-bottom:0}
+  .vd-l b{font-weight:800;white-space:nowrap}
+  .vd-tot{display:flex;justify-content:space-between;align-items:baseline;gap:24px;font:600 44px/1.2 Inter,sans-serif}
+  .vd-tot b{font:400 72px/1 "Archivo Black",sans-serif;white-space:nowrap}
+  .vd-ck{display:flex;flex-direction:column;gap:24px}
+  .vd-ck div{background:#FBF7EC;color:#0E3B2C;border-radius:30px;padding:34px 40px;display:flex;gap:28px;align-items:center;font:600 50px/1.2 Inter,sans-serif}
+  .vd-gr{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:24px}
+  .vd-gr div{background:#FBF7EC;color:#0E3B2C;border-radius:30px;padding:36px;display:flex;flex-direction:column;gap:8px;font:600 38px/1.2 Inter,sans-serif}
+  .vd-gr div:last-child{background:#F2C14E}
+  .vd-gr b{font:400 96px/1 "Archivo Black",sans-serif}
+  .vd-bar{display:flex;align-items:flex-end;gap:5px;height:300px}
+  .vd-bar i{flex:1;background:#F2C14E;border-radius:4px 4px 0 0}
+  .vd-f{font:600 52px/1.3 Inter,sans-serif}
+  .vd-t{font:400 46px/1.35 Inter,sans-serif;color:#E4EEE8}
+  .vd-t b{color:#F2C14E}
+  .vd-av{font:400 26px/1.4 Inter,sans-serif;color:#A9C4B6}
 </style>
 </head>
 <body>
@@ -95,6 +123,28 @@
         (s.total?'<div class="nt-tot"><span>'+fmt(s.total[0])+'</span><span>'+fmt(s.total[1])+'</span></div>':'')+
         (s.rodape?'<div class="nt-rod">'+fmt(s.rodape)+'</div>':'')+(s.mostrar_aviso&&d.aviso?'<div class="nt-av">'+esc(d.aviso)+'</div>':'')+'</div>'+
         (s.titulo?'<div class="nt-over">'+fmtTitle(s.titulo)+'</div>':'');
+      return;
+    }
+    if(t==='verde'){
+      document.body.className='verde';
+      a.innerHTML='';
+      var w=document.getElementById('extra'); if(!w){w=document.createElement('div');w.id='extra';document.body.appendChild(w);}
+      function hl(x){return esc(nb(x)).replace(/\*(.+?)\*/g,'<span class="hl">$1</span>').replace(/\n/g,'<br>')}
+      var ck='<svg width="56" height="56" viewBox="0 0 24 24" fill="none" stroke="#0E3B2C" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>';
+      var h='<div class="vd-top"><span>'+esc(d.marca||'')+'</span><span>'+(d.indice+1)+' / '+d.total+'</span></div><div class="vd">';
+      if(s.kicker)h+='<div class="vd-k">'+esc(s.kicker)+'</div>';
+      if(s.titulo)h+='<h1'+(d.indice===0?' class="capa"':'')+'>'+fmtTitle(s.titulo)+'</h1>';
+      if(s.texto_antes)h+='<div class="vd-t">'+fmt(s.texto_antes)+'</div>';
+      if(s.barras){h+='<div class="vd-bar">';for(var i=0;i<52;i++)h+='<i style="height:'+(16+i*5.2)+'px"></i>';h+='</div>';}
+      if(s.tabela){var tb=s.tabela;h+='<div class="vd-card">';if(tb.cab)h+='<div class="vd-cab"><span>'+esc(tb.cab[0])+'</span><span>'+esc(tb.cab[1]||'')+'</span></div>';
+        (tb.linhas||[]).forEach(function(l){h+='<div class="vd-l"><span>'+fmt(l[0])+'</span><b>'+esc(nb(l[1]||''))+'</b></div>'});h+='</div>';}
+      if(s.total)h+='<div class="vd-card"><div class="vd-tot"><span>'+esc(s.total[0])+'</span><b>'+esc(nb(s.total[1]))+'</b></div></div>';
+      if(s.checks)h+='<div class="vd-ck">'+s.checks.map(function(c){return '<div>'+ck+'<span>'+esc(c)+'</span></div>'}).join('')+'</div>';
+      if(s.grade)h+='<div class="vd-gr">'+s.grade.map(function(g){return '<div><b>'+esc(g[0])+'</b><span>'+esc(nb(g[1]))+'</span></div>'}).join('')+'</div>';
+      if(s.frase)h+='<div class="vd-f">'+hl(s.frase)+'</div>';
+      if(s.texto)h+='<div class="vd-t">'+fmt(s.texto)+'</div>';
+      if(s.mostrar_aviso&&d.aviso)h+='<div class="vd-av">'+esc(d.aviso)+'</div>';
+      w.innerHTML=h+'</div>';
       return;
     }
     var ex=document.getElementById('extra'); if(ex)ex.innerHTML='';
