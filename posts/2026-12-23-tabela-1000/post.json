@@ -1,0 +1,62 @@
+{
+  "title": "Tabela pra juntar R$ 1.000: como juntar dinheiro com 30 depósitos",
+  "description": "Tabela pra juntar R$ 1.000 com 30 depósitos pequenos: R$ 10, R$ 20, R$ 50 e R$ 100. Marca um a cada depósito. Comenta TABELA que no próximo post eu mostro a versão pra imprimir. #comojuntardinheiro #guardardinheiro #comoguardardinheiro #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "titulo": "Tabela pra juntar\n*R$ 1.000*",
+      "nota_titulo": "30 depósitos",
+      "linhas": [
+        [
+          "10 de R$ 10",
+          "R$ 100"
+        ],
+        [
+          "10 de R$ 20",
+          "R$ 200"
+        ],
+        [
+          "6 de R$ 50",
+          "R$ 300"
+        ],
+        [
+          "4 de R$ 100",
+          "R$ 400"
+        ]
+      ],
+      "total": [
+        "Total",
+        "R$ 1.000"
+      ],
+      "rodape": "Marca um a cada depósito, *na ordem que quiser*.",
+      "tipo": "notas",
+      "data": "23 de dezembro de 2026"
+    },
+    {
+      "titulo": "Quer a versão\n*pra imprimir*?",
+      "nota_titulo": "Como usar",
+      "linhas": [
+        [
+          "Sobrou R$ 10? Marca um de 10",
+          ""
+        ],
+        [
+          "Sobrou R$ 50? Marca um de 50",
+          ""
+        ],
+        [
+          "Até fechar os 30",
+          ""
+        ]
+      ],
+      "rodape": "Comenta *TABELA* que no próximo post eu mostro a versão pra imprimir.",
+      "tipo": "notas",
+      "data": "23 de dezembro de 2026",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}

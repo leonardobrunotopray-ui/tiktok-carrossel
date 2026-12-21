@@ -35,57 +35,6 @@
       "tipo": "verde"
     },
     {
-      "kicker": "OPÇÃO 4",
-      "titulo": "O desafio das\n*52 semanas*",
-      "texto_antes": "Semana 1: guarda R$ 1.\nSemana 2: R$ 2.\n… até a semana 52: R$ 52.",
-      "barras": true,
-      "total": [
-        "Total no fim do ano",
-        "R$ 1.378"
-      ],
-      "texto": "Dezembro aperta? Faz *ao contrário*: começa com R$ 52 e termina com R$ 1.",
-      "tipo": "verde"
-    },
-    {
-      "kicker": "OPÇÃO 1",
-      "titulo": "R$ 3 por dia\n*de onde?*",
-      "tabela": {
-        "cab": [
-          "Corta metade de um desses",
-          ""
-        ],
-        "linhas": [
-          [
-            "Café na rua",
-            "R$ 6"
-          ],
-          [
-            "Refri do almoço",
-            "R$ 6"
-          ],
-          [
-            "Taxa de entrega",
-            "R$ 6"
-          ]
-        ]
-      },
-      "frase": "R$ 3 × 365 dias = *R$ 1.095* no Natal.",
-      "texto": "Ninguém sente R$ 3 saindo. Por isso funciona.",
-      "tipo": "verde"
-    },
-    {
-      "kicker": "QUALQUER OPÇÃO",
-      "titulo": "Onde deixar\n*o dinheiro*",
-      "checks": [
-        "Rende todo dia",
-        "Tem garantia do FGC",
-        "Separado da conta do dia a dia"
-      ],
-      "frase": "Truque: agenda um *Pix automático* no dia do pagamento.",
-      "texto": "O que você não vê, você não gasta.",
-      "tipo": "verde"
-    },
-    {
       "kicker": "SUA VEZ",
       "titulo": "Qual você\n*escolhe?*",
       "grade": [

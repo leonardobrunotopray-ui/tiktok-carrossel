@@ -1,0 +1,54 @@
+{
+  "title": "Como juntar R$ 500 guardando pouco: quanto tempo leva",
+  "description": "Como juntar dinheiro: quanto tempo leva pra chegar em R$ 500 guardando R$ 5 por dia, R$ 10 por dia, R$ 20 por semana ou R$ 50 por mês. Escolhe o seu antes de arrastar. #comojuntardinheiro #guardardinheiro #comoguardardinheiro #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "titulo": "Quanto tempo pra juntar\n*R$ 500* guardando pouco?",
+      "nota_titulo": "Meta: R$ 500",
+      "linhas": [
+        [
+          "R$ 5 por dia",
+          "4 meses"
+        ],
+        [
+          "R$ 10 por dia",
+          "2 meses"
+        ],
+        [
+          "R$ 20 por semana",
+          "6 meses"
+        ],
+        [
+          "R$ 50 por mês",
+          "10 meses"
+        ]
+      ],
+      "rodape": "Escolhe o seu *antes de arrastar*.",
+      "tipo": "notas",
+      "data": "22 de dezembro de 2026"
+    },
+    {
+      "titulo": "Qual você\n*escolheu*?",
+      "nota_titulo": "Dica",
+      "linhas": [
+        [
+          "Separa no dia que o salário cai",
+          ""
+        ],
+        [
+          "Deixa numa conta que rende",
+          ""
+        ]
+      ],
+      "rodape": "Comenta *5*, *10*, *20* ou *50*.",
+      "tipo": "notas",
+      "data": "22 de dezembro de 2026",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}

@@ -1,0 +1,63 @@
+{
+  "title": "Como juntar R$ 2.000 em 2027: quanto guardar",
+  "description": "Como juntar dinheiro em 2027: pra chegar em R$ 2.000 dá pra guardar R$ 5,50 por dia, R$ 40 por semana ou R$ 170 por mês. Escolhe o seu antes de arrastar. #comojuntardinheiro #guardardinheiro #comoguardardinheiro #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "kicker": "META PRA 2027",
+      "titulo": "Como juntar\n*R$ 2.000* em 2027?",
+      "tabela": {
+        "cab": [
+          "Se você guardar…",
+          "Em dez/2027"
+        ],
+        "linhas": [
+          [
+            "*1.* R$ 5,50 por dia",
+            "R$ 2.007"
+          ],
+          [
+            "*2.* R$ 40 por semana",
+            "R$ 2.080"
+          ],
+          [
+            "*3.* R$ 170 por mês",
+            "R$ 2.040"
+          ]
+        ]
+      },
+      "frase": "Escolhe o seu *antes de arrastar* →",
+      "tipo": "verde"
+    },
+    {
+      "kicker": "SUA VEZ",
+      "titulo": "Qual você\n*escolhe?*",
+      "grade": [
+        [
+          "1",
+          "R$ 5,50 por dia"
+        ],
+        [
+          "2",
+          "R$ 40 por semana"
+        ],
+        [
+          "3",
+          "R$ 170 por mês"
+        ],
+        [
+          "?",
+          "Ainda não sei"
+        ]
+      ],
+      "frase": "Comenta *1, 2 ou 3*.",
+      "texto": "Dica: agenda um *Pix automático* pro dia do pagamento.",
+      "tipo": "verde",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}

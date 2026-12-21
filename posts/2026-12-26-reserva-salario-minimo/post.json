@@ -1,0 +1,54 @@
+{
+  "title": "Como juntar R$ 3.000 de reserva ganhando um salário mínimo",
+  "description": "Como juntar dinheiro ganhando um salário mínimo (R$ 1.621): quanto tempo pra ter R$ 3.000 de reserva guardando 5%, 10%, 15% ou 20%. Escolhe antes de arrastar. #comojuntardinheiro #guardardinheiro #comoguardardinheiro #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "titulo": "Ganho 1 salário mínimo.\nQuanto tempo pra *R$ 3.000*?",
+      "nota_titulo": "Salário: R$ 1.621",
+      "linhas": [
+        [
+          "5% (R$ 81)",
+          "38 meses"
+        ],
+        [
+          "10% (R$ 162)",
+          "19 meses"
+        ],
+        [
+          "15% (R$ 243)",
+          "13 meses"
+        ],
+        [
+          "20% (R$ 324)",
+          "10 meses"
+        ]
+      ],
+      "rodape": "Escolhe o seu *antes de arrastar*.",
+      "tipo": "notas",
+      "data": "26 de dezembro de 2026"
+    },
+    {
+      "titulo": "Qual cabe\nno seu *mês*?",
+      "nota_titulo": "Dica",
+      "linhas": [
+        [
+          "Começa com 5% se apertar",
+          ""
+        ],
+        [
+          "Sobe 5% quando der",
+          ""
+        ]
+      ],
+      "rodape": "Comenta *5*, *10*, *15* ou *20*.",
+      "tipo": "notas",
+      "data": "26 de dezembro de 2026",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}

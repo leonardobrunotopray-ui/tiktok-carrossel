@@ -1,0 +1,67 @@
+{
+  "title": "Como juntar R$ 20.000: quanto tempo leva",
+  "description": "Como juntar dinheiro: quanto tempo leva pra chegar em R$ 20.000 guardando R$ 500, R$ 1.000, R$ 1.500 ou R$ 2.000 por mês. Escolhe o seu antes de arrastar. #comojuntardinheiro #guardardinheiro #comoguardardinheiro #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "kicker": "META GRANDE",
+      "titulo": "Quanto tempo pra juntar\n*R$ 20.000?*",
+      "tabela": {
+        "cab": [
+          "Se você guardar…",
+          "Chega em"
+        ],
+        "linhas": [
+          [
+            "*1.* R$ 500 por mês",
+            "40 meses"
+          ],
+          [
+            "*2.* R$ 1.000 por mês",
+            "20 meses"
+          ],
+          [
+            "*3.* R$ 1.500 por mês",
+            "14 meses"
+          ],
+          [
+            "*4.* R$ 2.000 por mês",
+            "10 meses"
+          ]
+        ]
+      },
+      "frase": "Escolhe o seu *antes de arrastar* →",
+      "tipo": "verde"
+    },
+    {
+      "kicker": "SUA VEZ",
+      "titulo": "Qual você\n*escolhe?*",
+      "grade": [
+        [
+          "1",
+          "R$ 500/mês"
+        ],
+        [
+          "2",
+          "R$ 1.000/mês"
+        ],
+        [
+          "3",
+          "R$ 1.500/mês"
+        ],
+        [
+          "4",
+          "R$ 2.000/mês"
+        ]
+      ],
+      "frase": "Comenta *1, 2, 3 ou 4*.",
+      "texto": "Sem contar o rendimento. Com ele, chega *antes*.",
+      "tipo": "verde",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}

@@ -1,0 +1,67 @@
+{
+  "title": "Como juntar R$ 10.000: quanto tempo leva",
+  "description": "Como juntar dinheiro: quanto tempo leva pra chegar em R$ 10.000 guardando R$ 30 por dia, R$ 50 por dia, R$ 500 ou R$ 1.000 por mês. Escolhe o seu antes de arrastar. #comojuntardinheiro #guardardinheiro #comoguardardinheiro #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "kicker": "META GRANDE",
+      "titulo": "Quanto tempo pra juntar\n*R$ 10.000?*",
+      "tabela": {
+        "cab": [
+          "Se você guardar…",
+          "Chega em"
+        ],
+        "linhas": [
+          [
+            "*1.* R$ 30 por dia",
+            "12 meses"
+          ],
+          [
+            "*2.* R$ 50 por dia",
+            "7 meses"
+          ],
+          [
+            "*3.* R$ 500 por mês",
+            "20 meses"
+          ],
+          [
+            "*4.* R$ 1.000 por mês",
+            "10 meses"
+          ]
+        ]
+      },
+      "frase": "Escolhe o seu *antes de arrastar* →",
+      "tipo": "verde"
+    },
+    {
+      "kicker": "SUA VEZ",
+      "titulo": "Qual você\n*escolhe?*",
+      "grade": [
+        [
+          "1",
+          "R$ 30 por dia"
+        ],
+        [
+          "2",
+          "R$ 50 por dia"
+        ],
+        [
+          "3",
+          "R$ 500 por mês"
+        ],
+        [
+          "4",
+          "R$ 1.000 por mês"
+        ]
+      ],
+      "frase": "Comenta *1, 2, 3 ou 4*.",
+      "texto": "Meta grande? Divide em paradas de *R$ 1.000*.",
+      "tipo": "verde",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}
