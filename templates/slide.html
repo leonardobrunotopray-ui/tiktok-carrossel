@@ -65,7 +65,10 @@
   /* Tipo "verde" (visual do Claude Design). Campos: kicker, titulo (*destaque*), tabela {cab:[a,b], linhas:[[a,b]], total:[a,b]}, checks:[...], grade:[[n,txt]], barras:true, frase, texto, mostrar_aviso */
   body.verde{background:#0E3B2C}
   body.verde .top,body.verde .barra,body.verde .area,body.verde .aviso{display:none}
-  .vd{position:absolute;inset:0;box-sizing:border-box;padding:200px 90px 380px;display:flex;flex-direction:column;justify-content:center;gap:56px;color:#FBF7EC;font-family:Inter,"DejaVu Sans",sans-serif}
+  body.verde.vfoto{background:#0E3B2C var(--foto) center/cover no-repeat}
+  body.verde.vfoto::before{content:"";position:absolute;inset:0;background:linear-gradient(180deg,rgba(14,59,44,.88) 0%,rgba(14,59,44,.72) 45%,rgba(14,59,44,.35) 75%,rgba(14,59,44,.55) 100%)}
+  .vd-top{z-index:1}
+  .vd{position:absolute;z-index:1;inset:0;box-sizing:border-box;padding:200px 90px 380px;display:flex;flex-direction:column;justify-content:center;gap:56px;color:#FBF7EC;font-family:Inter,"DejaVu Sans",sans-serif}
   .vd-top{position:absolute;top:110px;left:90px;right:90px;display:flex;justify-content:space-between;font:600 30px/1 Inter,sans-serif;color:#CFE3D6}
   .vd-k{font:800 34px/1 Inter,sans-serif;letter-spacing:4px;color:#F2C14E}
   .vd h1{margin:0;font:400 100px/1.05 "Archivo Black",Archivo,sans-serif;letter-spacing:-1px}
@@ -126,7 +129,8 @@
       return;
     }
     if(t==='verde'){
-      document.body.className='verde';
+      document.body.className='verde'+(s.foto?' vfoto':'');
+      if(s.foto)document.body.style.setProperty('--foto','url("'+(d.base||'')+'/'+s.foto+'")');else document.body.style.removeProperty('--foto');
       a.innerHTML='';
       var w=document.getElementById('extra'); if(!w){w=document.createElement('div');w.id='extra';document.body.appendChild(w);}
       function hl(x){return esc(nb(x)).replace(/\*(.+?)\*/g,'<span class="hl">$1</span>').replace(/\n/g,'<br>')}

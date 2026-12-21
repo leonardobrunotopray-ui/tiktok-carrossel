@@ -5,50 +5,64 @@
   "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
   "slides": [
     {
-      "titulo": "Ganho 1 salário mínimo.\nQuanto tempo pra *R$ 3.000*?",
-      "nota_titulo": "Salário: R$ 1.621",
-      "linhas": [
-        [
-          "5% (R$ 81)",
-          "38 meses"
+      "tipo": "verde",
+      "kicker": "GANHANDO 1 SALÁRIO MÍNIMO",
+      "titulo": "Quanto tempo pra\n*R$ 3.000* de reserva?",
+      "tabela": {
+        "cab": [
+          "Guardando…",
+          "Chega em"
         ],
-        [
-          "10% (R$ 162)",
-          "19 meses"
-        ],
-        [
-          "15% (R$ 243)",
-          "13 meses"
-        ],
-        [
-          "20% (R$ 324)",
-          "10 meses"
+        "linhas": [
+          [
+            "*1.* 5% (R$ 81)",
+            "38 meses"
+          ],
+          [
+            "*2.* 10% (R$ 162)",
+            "19 meses"
+          ],
+          [
+            "*3.* 15% (R$ 243)",
+            "13 meses"
+          ],
+          [
+            "*4.* 20% (R$ 324)",
+            "10 meses"
+          ]
         ]
-      ],
-      "rodape": "Escolhe o seu *antes de arrastar*.",
-      "tipo": "notas",
-      "data": "26 de dezembro de 2026"
+      },
+      "frase": "Escolhe o seu *antes de arrastar* →"
     },
     {
-      "titulo": "Qual cabe\nno seu *mês*?",
-      "nota_titulo": "Dica",
-      "linhas": [
+      "tipo": "verde",
+      "kicker": "SUA VEZ",
+      "titulo": "Qual cabe\nno seu *mês?*",
+      "grade": [
         [
-          "Começa com 5% se apertar",
-          ""
+          "5%",
+          "R$ 81/mês"
         ],
         [
-          "Sobe 5% quando der",
-          ""
+          "10%",
+          "R$ 162/mês"
+        ],
+        [
+          "15%",
+          "R$ 243/mês"
+        ],
+        [
+          "20%",
+          "R$ 324/mês"
         ]
       ],
-      "rodape": "Comenta *5*, *10*, *15* ou *20*.",
-      "tipo": "notas",
-      "data": "26 de dezembro de 2026",
+      "frase": "Comenta *5, 10, 15 ou 20*.",
+      "texto": "Apertou? Começa com 5% e *sobe quando der*.",
       "mostrar_aviso": true
     }
   ],
   "cover_index": 0,
   "mode": "rascunho",
-  "auto_add_music": true
+  "auto_add_music": true,
+  "foto_prompt": "Vertical 9:16 amateur smartphone photo, natural window light. Hands of a person writing with a ballpoint pen in a small spiral notebook on a simple wooden kitchen table, a cup of coffee beside it. Everyday Brazilian home. No readable text, no faces, no banknotes."
 }
