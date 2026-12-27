@@ -1,0 +1,58 @@
+{
+  "title": "Tabela pra juntar R$ 500 com 24 depósitos",
+  "description": "Tabela pra conseguir juntar R$ 500 com 24 depósitos pequenos: R$ 10, R$ 20 e R$ 50. Marca um a cada depósito. #comojuntardinheiro #guardardinheiro #metas2027 #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "titulo": "Tabela pra juntar\n*R$ 500*",
+      "nota_titulo": "24 depósitos",
+      "linhas": [
+        [
+          "10 de R$ 10",
+          "R$ 100"
+        ],
+        [
+          "10 de R$ 20",
+          "R$ 200"
+        ],
+        [
+          "4 de R$ 50",
+          "R$ 200"
+        ]
+      ],
+      "total": [
+        "Total",
+        "R$ 500"
+      ],
+      "rodape": "Marca um a cada depósito, *na ordem que quiser*.",
+      "tipo": "notas",
+      "data": "29 de dezembro de 2026"
+    },
+    {
+      "titulo": "Como\n*usar*",
+      "nota_titulo": "Regra",
+      "linhas": [
+        [
+          "Sobrou R$ 10? Marca um de 10",
+          ""
+        ],
+        [
+          "Sobrou R$ 50? Marca um de 50",
+          ""
+        ],
+        [
+          "Até fechar os 24",
+          ""
+        ]
+      ],
+      "rodape": "Salva pra não perder.\nComenta *500* se vai começar.",
+      "tipo": "notas",
+      "data": "29 de dezembro de 2026",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}

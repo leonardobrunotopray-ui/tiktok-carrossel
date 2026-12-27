@@ -1,0 +1,58 @@
+{
+  "title": "Tabela pra juntar R$ 2.000 com 33 depósitos",
+  "description": "Tabela pra juntar R$ 2.000 em 2027 com 33 depósitos: R$ 20, R$ 50 e R$ 100. Marca um a cada depósito. #comojuntardinheiro #guardardinheiro #metas2027 #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "titulo": "Tabela pra juntar\n*R$ 2.000*",
+      "nota_titulo": "33 depósitos",
+      "linhas": [
+        [
+          "10 de R$ 20",
+          "R$ 200"
+        ],
+        [
+          "10 de R$ 50",
+          "R$ 500"
+        ],
+        [
+          "13 de R$ 100",
+          "R$ 1.300"
+        ]
+      ],
+      "total": [
+        "Total",
+        "R$ 2.000"
+      ],
+      "rodape": "Marca um a cada depósito, *na ordem que quiser*.",
+      "tipo": "notas",
+      "data": "2 de janeiro de 2027"
+    },
+    {
+      "titulo": "Como\n*usar*",
+      "nota_titulo": "Regra",
+      "linhas": [
+        [
+          "Sobrou R$ 20? Marca um de 20",
+          ""
+        ],
+        [
+          "Recebeu extra? Marca um de 100",
+          ""
+        ],
+        [
+          "Até fechar os 33",
+          ""
+        ]
+      ],
+      "rodape": "Salva pra não perder.\nComenta *2000* se vai começar.",
+      "tipo": "notas",
+      "data": "2 de janeiro de 2027",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}

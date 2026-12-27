@@ -1,0 +1,46 @@
+{
+  "title": "Como juntar R$ 1.000 em 2027: quanto guardar",
+  "description": "Como juntar dinheiro em 2027: pra chegar em R$ 1.000 dá pra guardar R$ 3 por dia, R$ 20 por semana ou R$ 90 por mês. Escolhe antes de arrastar. #comojuntardinheiro #guardardinheiro #metas2027 #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "titulo": "Como juntar *R$ 1.000*\nem 2027?",
+      "nota_titulo": "Meta: R$ 1.000",
+      "linhas": [
+        [
+          "R$ 3 por dia",
+          "R$ 1.095"
+        ],
+        [
+          "R$ 20 por semana",
+          "R$ 1.040"
+        ],
+        [
+          "R$ 90 por mês",
+          "R$ 1.080"
+        ]
+      ],
+      "rodape": "Escolhe o seu *antes de arrastar*.",
+      "tipo": "notas",
+      "data": "28 de dezembro de 2026"
+    },
+    {
+      "titulo": "Qual você\n*escolheu*?",
+      "nota_titulo": "Amanhã",
+      "linhas": [
+        [
+          "Tabela pra juntar R$ 500",
+          ""
+        ]
+      ],
+      "rodape": "Comenta *3*, *20* ou *90*.\nE segue pra ver a tabela amanhã.",
+      "tipo": "notas",
+      "data": "28 de dezembro de 2026",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true
+}

@@ -1,0 +1,64 @@
+{
+  "title": "Como juntar R$ 5.000 em 2027: quanto guardar",
+  "description": "Como juntar dinheiro em 2027: pra chegar em R$ 5.000 dá pra guardar R$ 14 por dia, R$ 100 por semana ou R$ 420 por mês. Escolhe antes de arrastar. #comojuntardinheiro #guardardinheiro #metas2027 #financaspessoais #educacaofinanceira",
+  "marca": "@grana.descomplicadaa",
+  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
+  "slides": [
+    {
+      "kicker": "META PRA 2027",
+      "titulo": "Como juntar\n*R$ 5.000* em 2027?",
+      "tabela": {
+        "cab": [
+          "Se você guardar…",
+          "Em dez/2027"
+        ],
+        "linhas": [
+          [
+            "*1.* R$ 14 por dia",
+            "R$ 5.110"
+          ],
+          [
+            "*2.* R$ 100 por semana",
+            "R$ 5.200"
+          ],
+          [
+            "*3.* R$ 420 por mês",
+            "R$ 5.040"
+          ]
+        ]
+      },
+      "frase": "Escolhe o seu *antes de arrastar* →",
+      "tipo": "verde"
+    },
+    {
+      "kicker": "SUA VEZ",
+      "titulo": "Qual você\n*escolhe?*",
+      "grade": [
+        [
+          "1",
+          "R$ 14 por dia"
+        ],
+        [
+          "2",
+          "R$ 100 por semana"
+        ],
+        [
+          "3",
+          "R$ 420 por mês"
+        ],
+        [
+          "?",
+          "Ainda não sei"
+        ]
+      ],
+      "frase": "Comenta *1, 2 ou 3*.",
+      "texto": "Segue: amanhã sai *a sua meta de 2027*.",
+      "tipo": "verde",
+      "mostrar_aviso": true
+    }
+  ],
+  "cover_index": 0,
+  "mode": "rascunho",
+  "auto_add_music": true,
+  "foto_prompt": "Vertical 9:16 amateur smartphone photo, natural window light. A small paper 2027 wall calendar and a simple ceramic piggy bank on a wooden kitchen table. Everyday Brazilian home, slightly imperfect framing. No readable text, no faces, no banknotes."
+}
