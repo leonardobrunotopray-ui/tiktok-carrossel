@@ -1,0 +1,80 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Archivo+Black&family=Inter:wght@400;600;800&display=swap" rel="stylesheet">
+<style>
+  html,body{margin:0;width:1080px;height:1920px;overflow:hidden;background:#0E3B2C}
+  #s{position:absolute;inset:0;color:#FBF7EC;font-family:Inter,sans-serif}
+  .top{position:absolute;top:110px;left:90px;right:90px;display:flex;justify-content:space-between;font:600 30px/1 Inter,sans-serif;color:#CFE3D6}
+  .k{position:absolute;left:90px;font:800 34px/1 Inter,sans-serif;letter-spacing:4px;color:#F2C14E}
+  h1{position:absolute;left:90px;right:90px;margin:0;font:400 100px/1.05 "Archivo Black",sans-serif;letter-spacing:-1px}
+  .hl{background:#F2C14E;color:#0E3B2C;padding:0 .12em;border-radius:.08em;-webkit-box-decoration-break:clone;box-decoration-break:clone}
+  .card{position:absolute;left:90px;right:90px;background:#FBF7EC;color:#0E3B2C;border-radius:36px;padding:40px 48px;box-sizing:border-box}
+  .row{display:flex;justify-content:space-between;align-items:baseline;gap:24px;font:400 50px/1.2 Inter,sans-serif;padding:20px 0;border-bottom:2px solid #DCD6C4}
+  .row:last-child{border-bottom:0}
+  .row b{font-weight:800}
+  .big{position:absolute;left:0;right:0;text-align:center;font:400 190px/1 "Archivo Black",sans-serif;color:#F2C14E}
+  .mid{position:absolute;left:90px;right:90px;text-align:center;font:600 54px/1.3 Inter,sans-serif}
+  .bars{position:absolute;left:90px;right:90px;display:flex;align-items:flex-end;gap:5px}
+  .bars i{flex:1;background:#F2C14E;border-radius:4px 4px 0 0}
+  .f{position:absolute;left:90px;right:90px;font:600 54px/1.3 Inter,sans-serif}
+  .av{position:absolute;left:90px;right:90px;top:1380px;font:400 26px/1.4 Inter,sans-serif;color:#A9C4B6}
+</style>
+</head>
+<body>
+<div id="s"></div>
+<script>
+// render(id, t): desenha o quadro do vídeo `id` no instante t (segundos). Determinístico, sem animação CSS.
+function clamp(x){return Math.max(0,Math.min(1,x))}
+function ease(x){x=clamp(x);return 1-Math.pow(1-x,3)}
+function brl(n){return 'R$\u00a0'+Math.round(n).toLocaleString('pt-BR')}
+function op(t,a,d){return ease((t-a)/(d||0.4))}
+function sl(t,a){var e=op(t,a,0.5);return 'opacity:'+e+';transform:translateY('+((1-e)*40)+'px)'}
+var V={
+  // Juntar R$ 1.000 em 2027: linhas entram uma a uma e o valor conta até o total
+  a:{dur:12,draw:function(t){
+    var rows=[['R$ 3 por dia',1095],['R$ 20 por semana',1040],['R$ 90 por mês',1080]];
+    var h='<div class="top"><span>@grana.descomplicadaa</span><span>2027</span></div>';
+    h+='<div class="k" style="top:330px;'+sl(t,0.1)+'">META PRA 2027</div>';
+    h+='<h1 style="top:400px;'+sl(t,0.3)+'">Como juntar<br><span class="hl">R$ 1.000</span> em 2027?</h1>';
+    h+='<div class="card" style="top:800px;'+sl(t,1.2)+'"><div class="row" style="font-size:30px;font-weight:600;color:#4D6B5E;padding-top:0;border-bottom:3px solid #0E3B2C"><span>Se você guardar…</span><span>Em dez/2027</span></div>';
+    rows.forEach(function(r,i){var a=2+i*1.6;var c=ease((t-a-0.3)/1.0);
+      h+='<div class="row" style="'+sl(t,a)+'"><span><b>'+(i+1)+'.</b> '+r[0]+'</span><b>'+brl(r[1]*c)+'</b></div>';});
+    h+='</div>';
+    h+='<div class="f" style="top:1270px;'+sl(t,7.6)+'">Qual você escolhe?<br>Comenta <span class="hl">1, 2 ou 3</span></div>';
+    h+='<div class="av" style="top:1480px;'+sl(t,8.4)+'">Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.</div>';
+    return h;}},
+  // Desafio das 52 semanas: barras crescem e o total acompanha
+  b:{dur:13,draw:function(t){
+    var p=clamp((t-2)/6.5), n=Math.floor(p*52+1e-9), tot=n*(n+1)/2;
+    var h='<div class="top"><span>@grana.descomplicadaa</span><span>2027</span></div>';
+    h+='<div class="k" style="top:300px;'+sl(t,0.1)+'">COMEÇA EM JANEIRO</div>';
+    h+='<h1 style="top:370px;'+sl(t,0.3)+'">Desafio das<br><span class="hl">52 semanas</span></h1>';
+    h+='<div class="mid" style="top:640px;'+sl(t,1)+'">Semana '+Math.max(n,1)+': guarda <b style="color:#F2C14E">'+brl(Math.max(n,1))+'</b></div>';
+    h+='<div class="bars" style="top:760px;height:360px">';
+    for(var i=1;i<=52;i++){var hh=i<=n?(18+i*6.3):0;h+='<i style="height:'+hh+'px"></i>';}
+    h+='</div>';
+    h+='<div class="card" style="top:1160px;display:flex;justify-content:space-between;align-items:baseline;'+sl(t,1.2)+'"><span style="font:600 44px/1.2 Inter">Total guardado</span><b style="font:400 80px/1 \'Archivo Black\'">'+brl(tot)+'</b></div>';
+    h+='<div class="f" style="top:1330px;font-size:46px;'+sl(t,9.2)+'">Comenta <span class="hl">EU VOU</span> se vai fazer.</div>';
+    h+='<div class="av" style="top:1440px;'+sl(t,9.8)+'">Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.</div>';
+    return h;}},
+  // R$ 10 por dia em 2027: meses passam e o total cresce
+  c:{dur:13,draw:function(t){
+    var meses=['jan','fev','mar','abr','mai','jun','jul','ago','set','out','nov','dez'];
+    var fim=[31,59,90,120,151,181,212,243,273,304,334,365];
+    var p=clamp((t-2.2)/6.5), d=Math.round(p*365), m=0; while(m<11&&d>fim[m])m++;
+    var h='<div class="top"><span>@grana.descomplicadaa</span><span>2027</span></div>';
+    h+='<div class="k" style="top:330px;'+sl(t,0.1)+'">E SE VOCÊ GUARDAR…</div>';
+    h+='<h1 style="top:400px;'+sl(t,0.3)+'"><span class="hl">R$ 10 por dia</span><br>em 2027?</h1>';
+    h+='<div class="mid" style="top:720px;color:#CFE3D6;'+sl(t,1.4)+'">'+(d>0?'até '+Math.min(d-(m?fim[m-1]:0),m?fim[m]-fim[m-1]:31)+' de '+meses[m]:'1º de janeiro')+'</div>';
+    h+='<div class="big" style="top:820px;'+sl(t,1.4)+'">'+brl(d*10)+'</div>';
+    h+='<div class="mid" style="top:1080px;'+sl(t,9.2)+'">Com R$ 20 por dia: <b style="color:#F2C14E">'+brl(7300)+'</b></div>';
+    h+='<div class="f" style="top:1220px;text-align:center;'+sl(t,10)+'">Quanto você vai guardar?<br>Comenta <span class="hl">10 ou 20</span></div>';
+    h+='<div class="av" style="top:1440px;text-align:center;'+sl(t,10.6)+'">Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.</div>';
+    return h;}}
+};
+function render(id,t){document.getElementById('s').innerHTML=V[id].draw(t);}
+</script>
+</body>
+</html>

@@ -168,6 +168,26 @@ async function main() {
     description: (ap.description ?? post.description ?? '').trim(),
     coverIndex: post.cover_index ?? 0,
   };
+  if (post.video) {
+    // Post de vídeo (sempre rascunho na caixa de entrada; legenda vai no app)
+    if (!config.publicBaseUrl) throw new Error('Defina PUBLIC_BASE_URL ou rode pelo GitHub Actions.');
+    const url = `${config.publicBaseUrl}/${encodeURIComponent(folder)}/${encodeURIComponent(post.video)}`;
+    console.log(`Post: ${folder}  (vídeo, rascunho na caixa de entrada)\n  ${url}`);
+    if (dryRun) { summary(`Teste do vídeo **${folder}**: tudo certo. Nada foi enviado.`); return; }
+    await waitReachable([url]);
+    const { publish_id } = await tiktok.postVideoInbox(url);
+    console.log(`  Enviado. publish_id=${publish_id}`);
+    const result = await waitForResult(publish_id);
+    if (result.status === 'FAILED') throw new Error(`Envio do vídeo falhou: ${result.fail_reason || 'motivo não informado'}`);
+    fs.writeFileSync(path.join(config.POSTS_DIR, folder, 'publicado.json'), JSON.stringify({
+      publish_id, status: result.status, tipo: 'video', mode: 'rascunho', em: new Date().toISOString(),
+    }, null, 2) + '\n');
+    const msg = `**${folder}** (vídeo) enviado para a caixa de entrada do app TikTok: abra o app, cole a legenda, escolha a música e publique.`;
+    console.log(msg.replace(/\*\*/g, ''));
+    summary(msg);
+    return;
+  }
+
   const urls = resolveImages(folder, post);
   validate(data, urls);
 

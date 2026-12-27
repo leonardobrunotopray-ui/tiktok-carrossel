@@ -108,8 +108,16 @@ function postCarousel({ title, description, imageUrls, coverIndex = 0, privacyLe
   });
 }
 
+// Vídeo para a caixa de entrada do app (rascunho): o dono abre no TikTok, põe música/legenda e publica.
+// Precisa do escopo video.upload e de URL no prefixo verificado (GitHub Pages).
+function postVideoInbox(videoUrl) {
+  return api('/v2/post/publish/inbox/video/init/', {
+    source_info: { source: 'PULL_FROM_URL', video_url: videoUrl },
+  });
+}
+
 function fetchStatus(publishId) {
   return api('/v2/post/publish/status/fetch/', { publish_id: publishId });
 }
 
-module.exports = { buildAuthUrl, exchangeCode, getAccessToken, creatorInfo, postCarousel, fetchStatus };
+module.exports = { buildAuthUrl, exchangeCode, getAccessToken, creatorInfo, postCarousel, postVideoInbox, fetchStatus };

@@ -1,35 +1,6 @@
 {
-  "title": "Desafio das 52 semanas 2027: como juntar R$ 1.378",
-  "description": "Desafio das 52 semanas 2027: guarda R$ 1 na semana 1, R$ 2 na semana 2… até R$ 52. No fim do ano: R$ 1.378. Começa hoje. #comojuntardinheiro #guardardinheiro #metas2027 #financaspessoais #educacaofinanceira",
-  "marca": "@grana.descomplicadaa",
-  "aviso": "Exemplo ilustrativo. Conteúdo educativo, não é recomendação financeira.",
-  "slides": [
-    {
-      "kicker": "COMEÇA HOJE",
-      "titulo": "Desafio das\n*52 semanas*",
-      "texto_antes": "Semana 1: R$ 1. Semana 2: R$ 2.\n… semana 52: R$ 52.",
-      "barras": true,
-      "total": [
-        "Total em dez/2027",
-        "R$ 1.378"
-      ],
-      "tipo": "verde"
-    },
-    {
-      "kicker": "DICA",
-      "titulo": "Dezembro\n*aperta?*",
-      "checks": [
-        "Faz ao contrário: começa com R$ 52",
-        "Ou pula de 2 em 2 semanas",
-        "Marca cada semana que cumprir"
-      ],
-      "frase": "Comenta *EU VOU* se vai fazer.",
-      "texto": "Salva pra lembrar toda semana.",
-      "tipo": "verde",
-      "mostrar_aviso": true
-    }
-  ],
-  "cover_index": 0,
-  "mode": "rascunho",
-  "auto_add_music": true
+  "title": "Desafio das 52 semanas 2027",
+  "description": "Desafio das 52 semanas 2027: R$ 1 na semana 1, R$ 2 na semana 2… até R$ 52. No fim do ano: R$ 1.378. Comenta EU VOU se vai fazer. #comojuntardinheiro #guardardinheiro #metas2027 #financaspessoais #educacaofinanceira",
+  "video": "video.mp4",
+  "mode": "rascunho"
 }
