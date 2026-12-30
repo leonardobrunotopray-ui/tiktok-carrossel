@@ -13,7 +13,7 @@ Este arquivo é a memória do projeto. Leia antes de qualquer tarefa. Atualize a
 - Cada post é uma pasta `posts/AAAA-MM-DD-tema/` com `post.json`. Se tiver `slides`, `bin/gerar.js` (Playwright + `templates/slide.html`) gera `01.jpg`, `02.jpg`… 1080×1920.
 - `bin/postar.js` envia pela **Content Posting API** (photo post, `PULL_FROM_URL` do GitHub Pages). `publicado.json` marca o que já saiu.
 - Workflows (aba Actions):
-  - **Publicar no TikTok** (`publicar.yml`): agenda 5 tentativas por dia (17:07, 17:37, 18:07, 18:37, 19:07 de Brasília) porque o cron do GitHub atrasa 30–90 min. Trava: no máximo 1 post por dia (horário de Brasília). Manual: input `pasta` (vazio = próximo da fila) e `teste`.
+  - **Publicar no TikTok** (`publicar.yml`): agenda 5 tentativas por dia (17:07, 17:37, 18:07, 18:37, 19:07 de Brasília) porque o cron do GitHub atrasa 30–90 min. Trava: no máximo 1 post por dia (horário de Brasília) e, desde 30/12, execuções agendadas só enviam entre 15h e 23h59 de Brasília (em 29/12 o cron atrasou ~5h e mandou o post do dia às 00:12). Manual: input `pasta` (vazio = próximo da fila) e `teste`.
   - **Autorizar TikTok** (`autorizar.yml`): 1ª rodada sem input mostra link (via `autorizar.html`, que decodifica o Client key; o GitHub mascara secrets até em base64, por isso hex invertido); 2ª rodada com `url_retorno` (URL da `callback.html`).
   - **Atualizar site** (`site.yml`): deploy do Pages; os workflows disparam ele depois de commits do bot.
 - Tokens: `tokens.enc` (AES-256-GCM com o secret `TIKTOK_TOKEN_KEY`), renovados a cada execução.

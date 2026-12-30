@@ -62,6 +62,10 @@ function pickFolder() {
     // Envio agendado: no máximo 1 post por dia. Se já saiu um hoje (por exemplo, enviado à mão
     // porque o agendamento do GitHub atrasou), não manda o de amanhã antes da hora.
     if (process.env.EVENTO === 'schedule') {
+      // O cron do GitHub às vezes atrasa horas e roda depois da meia-noite: aí mandaria o post
+      // do dia seguinte de madrugada. Agendado só envia entre 15h e 23h59 de Brasília.
+      const hora = Number(new Date().toLocaleString('en-US', { timeZone: 'America/Sao_Paulo', hour: 'numeric', hour12: false })) % 24;
+      if (hora < 15) { console.log(`Fora do horário (${hora}h em Brasília). Fica para a tarde.`); summary('Fora do horário de envio (madrugada/manhã). Fica para a tarde.'); process.exit(0); }
       const hoje = diaBrasil(Date.now());
       const jaSaiu = listPostDirs().some((d) => {
         const pub = readJson(path.join(config.POSTS_DIR, d, 'publicado.json'));
